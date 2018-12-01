@@ -4,7 +4,7 @@
 //fish, fisherman, nets, fishermen, job
 //
 //catch, seas, food
-// 
+//
 // - Dab
 
 
@@ -63,7 +63,7 @@
 }
 }
 
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"I could certainly show thee how to fish. It doesn't look like thou dost have the patience for it, though.",
 "Catching fish is all a matter of knowing when and where to cast the nets. I might be able to show thee such things, but then thou wouldst have to remember it. ",
@@ -193,7 +193,7 @@
 "I enjoy the time I spend riding the waves offshore, waiting to haul in the newest catch."
 }
 }
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"I could certainly show thee how to fish. It doesn't look like thou dost have the patience for it, though.",
 "Catching fish is all a matter of knowing when and where to cast the nets. I might be able to show thee such things, but then thou wouldst have to remember it. ",
@@ -308,7 +308,7 @@
 "I like ridin' the waves offshore, waitin' to haul in the newest catch."
 }
 }
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"Want to learn to fish? Don't look like thou got the patience for it.",
 "Fishin's a simple thing. I could teach thee some tricks, though.",

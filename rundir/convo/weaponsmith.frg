@@ -4,7 +4,7 @@
 //sword, axe, weapon, mace, job
 //
 //
-// 
+//
 // - Dab
 
 #Fragment Britannia, Job, Britannia_Weaponsmith {
@@ -13,21 +13,21 @@
 
 #Key "*forge*" {
 #Attitude Wicked {
-"I forge swords, axes... many different kinds of weapons.  'Tis what a 
+"I forge swords, axes... many different kinds of weapons.  'Tis what a
 weaponsmith does.",
 "I forge many things.",
 "I create maces and swords and... well, weapons!"
 }
 
 #Attitude Neutral {
-"I forge swords, axes... many different kinds of weapons.  'Tis what a 
+"I forge swords, axes... many different kinds of weapons.  'Tis what a
 weaponsmith does.",
 "I forge many things.",
 "I create maces and swords and... well, weapons!"
 }
 
 #Attitude Goodhearted {
-"I forge swords, axes... many different kinds of weapons.  'Tis what a 
+"I forge swords, axes... many different kinds of weapons.  'Tis what a
 weaponsmith does.",
 "I forge many things.",
 "I create maces and swords and... well, weapons!"
@@ -77,12 +77,12 @@ weaponsmith does.",
 			}
 #Attitude Neutral {
 	"I sell swords at a fair price.",
-"A good smith should always have swords, daggers, and axes in their 
+"A good smith should always have swords, daggers, and axes in their
 inventory.", "Making thine own sword is not as difficult as it may seem."
 			}
 #Attitude Goodhearted {
 	"I sell swords at a competitive price $milord/milady$.",
-"I always try to carry a supply of swords, daggers and axes, 
+"I always try to carry a supply of swords, daggers and axes,
 $milord/milady$.", "I have several swords in stock."
 			}
 			}
@@ -140,9 +140,9 @@ $milord/milady$.", "I have several swords in stock."
 			}
 			}
 
-#KEY "*bardiche*", "*hammer*", "*staff*", "*scimitar*", "*axe*", 
-"*fork*", "*spear*", "*staff*", "*maul*", "*meat cleaver*", 
-"*halberd*", "*kryss*", "*kitana*", "*cutlass*", "*dagger*", "*crossbow*", 
+#KEY "*bardiche*", "*hammer*", "*staff*", "*scimitar*", "*axe*",
+"*fork*", "*spear*", "*staff*", "*maul*", "*meat cleaver*",
+"*halberd*", "*kryss*", "*kitana*", "*cutlass*", "*dagger*", "*crossbow*",
 "*club*", "*bullwhip*", "*bow*", "*hammer*", "*knife*" {
 	#Attitude Wicked {
 	"I got a bunch of different weapons.",
@@ -169,24 +169,24 @@ $milord/milady$.", "I have several swords in stock."
 	"I make several types of weapons.",
 "Weapons are for sale here.",
 "I sell several kinds of weapons.",
-"I have swords, halberds, scimitars, maces... many different weapons for 
+"I have swords, halberds, scimitars, maces... many different weapons for
 sale."
 			}
 #Attitude Neutral {
 	"I make several types of weapons.",
 "I sell weapons here.",
-"Of course, with the right tools and skills, thou could probably make thy 
+"Of course, with the right tools and skills, thou could probably make thy
 own weapons.",
-"I have a large variety of weapons.  Swords, daggers, axes, bardiches... 
+"I have a large variety of weapons.  Swords, daggers, axes, bardiches...
 just name it!"
 			}
 #Attitude Goodhearted {
 	"I make and sell several types of weapons.",
 "I carry weapons for sale here.",
 "I have Scimitars, I have axes, I have spears!  And that's just the start.",
-"Of course, with the right tools and skills, thou could probably make thy 
+"Of course, with the right tools and skills, thou could probably make thy
 own weapons, $milord/milady$.",
-"Name thy weapon, $milord/milady$.  Swords?  Got 'em!  War hammers?  Got 
+"Name thy weapon, $milord/milady$.  Swords?  Got 'em!  War hammers?  Got
 those too!"
 			}
 }
@@ -196,21 +196,21 @@ those too!"
 
 #Key "*forge*" {
 #Attitude Wicked {
-"I forge swords, axes... many different kinds of weapons.  'Tis what a 
+"I forge swords, axes... many different kinds of weapons.  'Tis what a
 weaponsmith does.",
 "I forge many things.",
 "I create maces and swords and... well, weapons!"
 }
 
 #Attitude Neutral {
-"I forge swords, axes... many different kinds of weapons.  'Tis what a 
+"I forge swords, axes... many different kinds of weapons.  'Tis what a
 weaponsmith does.",
 "I forge many things.",
 "I create maces and swords and... well, weapons!"
 }
 
 #Attitude Goodhearted {
-"I forge swords, axes... many different kinds of weapons.  'Tis what a 
+"I forge swords, axes... many different kinds of weapons.  'Tis what a
 weaponsmith does.",
 "I forge many things.",
 "I create maces and swords and... well, weapons!"
@@ -258,12 +258,12 @@ weaponsmith does.",
 			}
 #Attitude Neutral {
 	"I sell swords at a fair price.",
-"A good smith should always have swords, daggers, and axes in their 
+"A good smith should always have swords, daggers, and axes in their
 inventory.", "Making thine own sword is not as difficult as it may seem."
 			}
 #Attitude Goodhearted {
 	"I sell swords at a competitive price $milord/milady$.",
-"I always try to carry a supply of swords, daggers and axes, 
+"I always try to carry a supply of swords, daggers and axes,
 $milord/milady$.", "I have several swords in stock."
 			}
 			}
@@ -347,24 +347,24 @@ $milord/milady$.", "I have several swords in stock."
 	"I make several types of weapons.",
 "Weapons are for sale here.",
 "I sell several kinds of weapons.",
-"I have swords, halberds, scimitars, maces... many different weapons for 
+"I have swords, halberds, scimitars, maces... many different weapons for
 sale."
 			}
 #Attitude Neutral {
 	"I make several types of weapons.",
 "I sell weapons here.",
-"Of course, with the right tools and skills, thou could probably make thy 
+"Of course, with the right tools and skills, thou could probably make thy
 own weapons.",
-"I have a large variety of weapons.  Swords, daggers, axes, bardiches... 
+"I have a large variety of weapons.  Swords, daggers, axes, bardiches...
 just name it!"
 			}
 #Attitude Goodhearted {
 	"I make and sell several types of weapons.",
 "I carry weapons for sale here.",
 "I have Scimitars, I have axes, I have spears!  And that's just the start.",
-"Of course, with the right tools and skills, thou could probably make thy 
+"Of course, with the right tools and skills, thou could probably make thy
 own weapons, $milord/milady$.",
-"Name thy weapon, $milord/milady$.  Swords?  Got 'em!  War hammers?  Got 
+"Name thy weapon, $milord/milady$.  Swords?  Got 'em!  War hammers?  Got
 those too!"
 			}
 
@@ -374,21 +374,21 @@ those too!"
 #Sophistication Low {
 #Key "*forge*" {
 #Attitude Wicked {
-"I forge swords, axes... many different kinds of weapons.  'Tis what a 
+"I forge swords, axes... many different kinds of weapons.  'Tis what a
 weaponsmith does.",
 "I forge many things.",
 "I create maces and swords and... well, weapons!"
 }
 
 #Attitude Neutral {
-"I forge swords, axes... many different kinds of weapons.  'Tis what a 
+"I forge swords, axes... many different kinds of weapons.  'Tis what a
 weaponsmith does.",
 "I forge many things.",
 "I create maces and swords and... well, weapons!"
 }
 
 #Attitude Goodhearted {
-"I forge swords, axes... many different kinds of weapons.  'Tis what a 
+"I forge swords, axes... many different kinds of weapons.  'Tis what a
 weaponsmith does.",
 "I forge many things.",
 "I create maces and swords and... well, weapons!"
@@ -436,12 +436,12 @@ weaponsmith does.",
 			}
 #Attitude Neutral {
 	"I sell swords at a fair price.",
-"A good smith should always have swords, daggers, and axes in their 
+"A good smith should always have swords, daggers, and axes in their
 inventory.", "Making thine own sword is not as difficult as it may seem."
 			}
 #Attitude Goodhearted {
 	"I sell swords at a competitive price $milord/milady$.",
-"I always try to carry a supply of swords, daggers and axes, 
+"I always try to carry a supply of swords, daggers and axes,
 $milord/milady$.", "I have several swords in stock."
 			}
 			}
@@ -525,24 +525,24 @@ $milord/milady$.", "I have several swords in stock."
 	"I make several types of weapons.",
 "Weapons are for sale here.",
 "I sell several kinds of weapons.",
-"I have swords, halberds, scimitars, maces... many different weapons for 
+"I have swords, halberds, scimitars, maces... many different weapons for
 sale."
 			}
 #Attitude Neutral {
 	"I make several types of weapons.",
 "I sell weapons here.",
-"Of course, with the right tools and skills, thou could probably make thy 
+"Of course, with the right tools and skills, thou could probably make thy
 own weapons.",
-"I have a large variety of weapons.  Swords, daggers, axes, bardiches... 
+"I have a large variety of weapons.  Swords, daggers, axes, bardiches...
 just name it!"
 			}
 #Attitude Goodhearted {
 	"I make and sell several types of weapons.",
 "I carry weapons for sale here.",
 "I have Scimitars, I have axes, I have spears!  And that's just the start.",
-"Of course, with the right tools and skills, thou could probably make thy 
+"Of course, with the right tools and skills, thou could probably make thy
 own weapons, $milord/milady$.",
-"Name thy weapon, $milord/milady$.  Swords?  Got 'em!  War hammers?  Got 
+"Name thy weapon, $milord/milady$.  Swords?  Got 'em!  War hammers?  Got
 those too!"
 			}
 }

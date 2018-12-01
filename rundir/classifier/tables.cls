@@ -4,7 +4,7 @@ effecttable main =
 	30 effecttable "armor effects"
 	30 effecttable "scrolls"
 	7  effecttable "useables"
-	15 effecttable "useons"			
+	15 effecttable "useons"
 	7  effecttable "wearables"
 	} ;
 
@@ -34,7 +34,7 @@ effecttable main =
 			8  effect "weapon skill 4" { weapons 1 }
 			3  effect "weapon skill 5" { weapons 1 }
 			} ;
-	
+
 		effecttable "weapon other effects" =
 			{
 			20  effect "hit silver"        { weapons 1 }
@@ -49,10 +49,10 @@ effecttable main =
 			4		effect "hit mana drain"		 { weapons 1 }
 			12	effect "hit paralyze"			 { weapons 1 }
 			} ;
-	
+
 
 	// **********************************************
-	effecttable "armor effects" = 
+	effecttable "armor effects" =
 		{
 		75 effecttable "armor defense increasers"
 		25 effecttable "durability effects"
@@ -80,14 +80,14 @@ effecttable main =
 // ************************************************
 	effecttable "useables"	=
 		{
-		20	 effect "use birds eye" { stationary 1 } 
+		20	 effect "use birds eye" { stationary 1 }
 		40	 effecttable "use helpers"
 		10	 effecttable "use cursed items"
 		20	 effecttable "use benificial items"
 		15	 effecttable "use escapes"
 		5	   effecttable "use summoners"
 		};
-		
+
 		effecttable "use helpers" =
 			{
 			30   effect "use restoration" { stationary 1 }
@@ -121,7 +121,7 @@ effecttable main =
 			50   effect "use teleport" { rings 1 }
 		  50 	 effect "use invisibility" { rings 1 }
 			};
-		
+
 		effecttable "use summoners" =
 			{
 			55  effect "use summon creature" { stationary 1 }
@@ -149,7 +149,7 @@ effecttable main =
 
 		effecttable "useon stat alterers" =
 			{
-			33	 effect "useon clumsy"  { targetables 1 }					
+			33	 effect "useon clumsy"  { targetables 1 }
 		  33   effect "useon feeblemind" { targetables 1 }
 		  33   effect "useon weaken" { targetables 1 }
 		  };
@@ -202,7 +202,7 @@ effecttable main =
 		  };
 
 // **************************************************
-	
+
 	effecttable "scrolls" =
 		{
 		80	 effecttable "circle one"
@@ -225,8 +225,8 @@ effecttable main =
 		10	 effect "magic arrow"			{ scroll 1	}
 		10	 effect "night sight" 		{ scroll 1	}
 		10	 effect "weaken"					{ scroll 1	}
-		};				
-						
+		};
+
 		effecttable "circle two" =
 		{
 		10	 effect "agility" 				{ scroll 1	}
@@ -274,7 +274,7 @@ effecttable main =
 		10	 effect "poison field" 			{ scroll 1	}
 		10	 effect "summon creature"		{ scroll 1	}
 		};
-		
+
 		effecttable "circle six" =
 		{
 		10	 effect "dispel" 					{ scroll 1	}
@@ -286,7 +286,7 @@ effecttable main =
 		10	 effect "paralyzation field" 	{ scroll 1	}
 		10	 effect "reveal"					{ scroll 1	}
 		};
-				
+
 		effecttable "circle seven" =
 		{
 		10	 effect "chain lightning" { scroll 1	}
@@ -310,4 +310,4 @@ effecttable main =
 		10	 effect "summon fire elemental" 		{ scroll 1	}
 		10	 effect "summon water elemental" 		{ scroll 1	}
 		};
-		
+

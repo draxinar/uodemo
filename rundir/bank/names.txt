@@ -10,76 +10,76 @@ template.1008:# Innkeeper
 template.1009:# Jailor
 template.1010:# Jeweler
 template.1011:# Tanner
-template.1012:# Mage 
-template.1013:# Pirate 
-template.1014:# Provisioner 
-template.1015:# Sailor 
-template.1016:# Shipwright 
-template.1017:# Tailor 
-template.1018:# Weaver 
-template.1019:# Tavernkeeper 
-template.1020:# Thief 
-template.1021:# Tinker 
-template.1022:# WeaponsTrainer 
-template.1023:# Weaponsmith 
-template.1024:# Carpenter 
-template.1025:# Sculpter 
+template.1012:# Mage
+template.1013:# Pirate
+template.1014:# Provisioner
+template.1015:# Sailor
+template.1016:# Shipwright
+template.1017:# Tailor
+template.1018:# Weaver
+template.1019:# Tavernkeeper
+template.1020:# Thief
+template.1021:# Tinker
+template.1022:# WeaponsTrainer
+template.1023:# Weaponsmith
+template.1024:# Carpenter
+template.1025:# Sculpter
 template.1026:# Artist
-template.1027:# Alchemist 
-template.1028:# Glassblower 
-template.1029:# Bard 
+template.1027:# Alchemist
+template.1028:# Glassblower
+template.1029:# Bard
 template.1030:# Fisherman
 template.1031:# Waitress
-template.1032:# Animal Trainer 
-template.1033:# Rancher 
-template.1034:# Cobbler 
-template.1035:# Beggar  
-template.1036:# Scribe 
+template.1032:# Animal Trainer
+template.1033:# Rancher
+template.1034:# Cobbler
+template.1035:# Beggar
+template.1036:# Scribe
 template.1037:# Miner
-template.1038:# Mayor 
-template.1039:# Gambler 
-template.1040:# Brigand 
-template.1041:# Architecht 
-template.1042:# Mapmaker 
-template.1043:# Gypsy   
-template.1044:# Herbalist 
-template.1045:# Judge 
-template.1046:# Cook 
-template.1047:# Monk 
+template.1038:# Mayor
+template.1039:# Gambler
+template.1040:# Brigand
+template.1041:# Architecht
+template.1042:# Mapmaker
+template.1043:# Gypsy
+template.1044:# Herbalist
+template.1045:# Judge
+template.1046:# Cook
+template.1047:# Monk
 template.1048:# Miller
-template.1049:# Minter 
-template.1050:# Farmer 
-template.1051:# Veterinarian 
-template.1052:# Bard GuildMistress 
-template.1053:# Blacksmith 
-template.1054:# Warrior 
-template.1055:# Mercenary 
+template.1049:# Minter
+template.1050:# Farmer
+template.1051:# Veterinarian
+template.1052:# Bard GuildMistress
+template.1053:# Blacksmith
+template.1054:# Warrior
+template.1055:# Mercenary
 template.1056:# Fighter
-template.1057:# Actor 
-template.1058:# Mage GuildMaster  
-template.1059:# Warrior GuildMaster 
+template.1057:# Actor
+template.1058:# Mage GuildMaster
+template.1059:# Warrior GuildMaster
 template.1060:# Thief GuildMaster
-template.1061:# Ranger GuildMaster 
-template.1062:# Healer GuildMaster 
+template.1061:# Ranger GuildMaster
+template.1062:# Healer GuildMaster
 template.1063:# Miner GuildMaster
-template.1064:# Merchant GuildMaster 
-template.1065:# Tinker GuildMaster 
-template.1067:# Fishing GuildMaster 
-template.1068:# Magincia Council Member 
-template.1069:# Magincia Servant 
-template.1070:# Ocllo Cashual 
-template.1071:# Ocllo Priestess 
-template.1072:# Ocllo Runner  
-template.1073:# Prisoner 
-template.1074:# Paladin 
+template.1064:# Merchant GuildMaster
+template.1065:# Tinker GuildMaster
+template.1067:# Fishing GuildMaster
+template.1068:# Magincia Council Member
+template.1069:# Magincia Servant
+template.1070:# Ocllo Cashual
+template.1071:# Ocllo Priestess
+template.1072:# Ocllo Runner
+template.1073:# Prisoner
+template.1074:# Paladin
 template.1075:# Ranger
 template.1076:# Mage (non-shopkeeper)
-template.1077:# Beekeeper 
-template.1078:# Shepherdess 
+template.1077:# Beekeeper
+template.1078:# Shepherdess
 template.1079:# Fur Trader
-template.1080:# Banker 
+template.1080:# Banker
 template.1081:# Healer (non-shopkeeper)
-template.1082:# Veggie Seller 
+template.1082:# Veggie Seller
 template.1083:# Guard
 template.1084:# Guard
 
@@ -105,7 +105,7 @@ template.1511:# Pouch Template "Meager" quality
 template.1512:# Pouch Template "Average" quality
 template.1513:# Pouch Template "Rich" quality
 template.1514:# Pouch Template "Filthy Rich" quality
-template.1515:# Poor Goodie Template 
+template.1515:# Poor Goodie Template
 template.1516:# Poor Goodie Template variation 1
 template.1517:# Poor Goodie Template variation 2
 template.1518:# Poor Goodie Template variation 3
@@ -146,14 +146,14 @@ template.1551:# turnip crop
 template.1552:# wheat crop
 template.1553:# spider silk reagent
 template.1554:# black pearl reagent
-template.1555:# exploding shrooms 
-template.1556:# Quest Egg 
+template.1555:# exploding shrooms
+template.1556:# Quest Egg
 
-template.1557:# ORC GROUP 
+template.1557:# ORC GROUP
 template.1558:# Small Lizardman Camp
 template.1559:# Small Ratman Camp
 template.1561:# Small Orc Camp
-template.1562:# Band of 5 Lizardmen 
+template.1562:# Band of 5 Lizardmen
 template.1563:# Band of 5 Ratman
 
 template.1564:# Plus Int Mage Hat
@@ -236,10 +236,10 @@ template.2007:# Armorer (Shields)
 template.2008:# Weaponeer
 template.2009:# Weaponeer (bladed weapons)
 template.2010:# Weaponeer
-template.2011:# Shopkeeper Mages (Basic Stock) 
-template.2012:# 2nd Circle Mage Stock 
-template.2013:# 3rd Circle Mage Stock 
-template.2014:# 4th Circle Mage Stock 
+template.2011:# Shopkeeper Mages (Basic Stock)
+template.2012:# 2nd Circle Mage Stock
+template.2013:# 3rd Circle Mage Stock
+template.2014:# 4th Circle Mage Stock
 
 template.2998:# Male Generic Starting Clothes
 template.2999:# Female Generic Starting Clothes
@@ -367,7 +367,7 @@ template.576:# big stag      Difficulty 2
 template.577:# giant serpent Difficulty 6
 template.579:# drakes        Difficulty 7
 template.581:# small snake   Difficulty 2
-template.582:# daemon for Mark Franz -- shouldn't be generated 
+template.582:# daemon for Mark Franz -- shouldn't be generated
 template.583:# liche
 template.597:# daemon        (Summoning Spell)
 template.598:# earth elemental (Summoning Spell)

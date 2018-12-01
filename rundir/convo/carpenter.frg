@@ -6,7 +6,7 @@
 
 //
 //
-// 
+//
 // - cwm
 
 
@@ -26,7 +26,7 @@
 "Carpentry and woodcarving are my art and my livelihood."
 		}
 		}
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"What, dost thou want to learn some wood working? I'm not sure that thou art trainable.",
 "Thou dost need some skill to craft anything out of wood. I might be able to teach thee a thing or two, but I can't promise anything.",
@@ -44,7 +44,7 @@
 			}
 		}
 #KEY "*carpent*" "*woodcarving*"  "*joining*" {
-#Attitude Wicked { 
+#Attitude Wicked {
 "I make furniture and do woodworking for houses.",
 "I do carpentry of all kinds."
 		}
@@ -81,7 +81,7 @@
 "I'm willing to part with some of my extra tools. With the right skill, thou couldst do thine own woodworking.",
 "I can provide thee with the tools of my trade."
 		}
-		}		
+		}
 }
 #Sophistication Medium {
 #KEY "*job*", "*what*do*do*", "*occupation*", "*profession*" {
@@ -98,7 +98,7 @@
 "Carpentry and woodcarving are my art and my livelihood."
 		}
 		}
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"What, dost thou want to learn some wood working? I'm not sure that thou art trainable.",
 "Thou dost need some skill to craft anything out of wood. I might be able to teach thee a thing or two, but I can't promise anything.",
@@ -116,7 +116,7 @@
 			}
 		}
 #KEY "*carpent*" "*woodcarving*"  "*joining*" {
-#Attitude Wicked { 
+#Attitude Wicked {
 "I make furniture and do woodworking for houses.",
 "I do carpentry of all kinds."
 		}
@@ -153,7 +153,7 @@
 "I'm willing to part with some of my extra tools.",
 "I can provide thee with the tools of my trade. The skill comes with practice."
 		}
-		}		
+		}
 }
 #Sophistication Low {
 #KEY "*job*", "*what*do*do*", "*profession*", "*occupation*" {
@@ -170,7 +170,7 @@
 "Carpentry and woodcarving are my livelihood."
 		}
 		}
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"What, dost thou want to learn to work wood? I'm not sure that thou art able.",
 "Thou dost need skill to make anything out of wood. I might be able to teach thee some, but I ain't promisin' nothin'.",
@@ -188,7 +188,7 @@
 			}
 		}
 #KEY "*carpent*" "*woodcarving*"  "*joining*" {
-#Attitude Wicked { 
+#Attitude Wicked {
 "I make furniture and do woodworking for houses.",
 "I do carpentry of all kinds."
 		}
@@ -225,6 +225,6 @@
 "I'm willing to part with some of my extra tools. Of course some skill is needed to use 'em.",
 "I can provide thee with the tools of my trade."
 		}
-		}		
+		}
 }
 		}

@@ -4,7 +4,7 @@
 // runner, job, message, cashual
 //
 //
-// 
+//
 // - Dab
 
 
@@ -52,7 +52,7 @@
 
 #Attitude Goodhearted {
 "I often carry messages for the members of the Cashual.  They are very important people who bring water for the crops."
-	
+
 			}
 }
 }
@@ -100,7 +100,7 @@
 
 #Attitude Goodhearted {
 "I often carry messages for the members of the Cashual.  They are very important people who bring water for the crops."
-	
+
 			}
 }
 }
@@ -149,7 +149,7 @@
 #Attitude Goodhearted {
 "I tend to carry messages for the members of the Cashual. They're really important people who bring water for the
 crops."
-	
+
 			}
 }
 }

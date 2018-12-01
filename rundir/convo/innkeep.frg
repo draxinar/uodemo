@@ -30,11 +30,11 @@
         #Key "room", "rent", "stay the night", "sleep", "for the night", "bed" {
             #Attitude Wicked {
                 #Notoriety Infamous {
-                    "I suppose that thou desirest a room. And I likewise suppose 
+                    "I suppose that thou desirest a room. And I likewise suppose
                         that I might find it possible to grant thee thy wish. If
                         thou agreest not to sully the sheets.",
-                    "Ah, so foul $ruffians/harpies$ like thyself actually sleep 
-                        by night? And here I was thinking that such people spent 
+                    "Ah, so foul $ruffians/harpies$ like thyself actually sleep
+                        by night? And here I was thinking that such people spent
                         their nights under children's beds.",
                     "I suppose I shall have to place a sign 'pon my inn, declaring
                         that the Great and Vile, Killer of Infants and Slayer of
@@ -42,7 +42,7 @@
                         here once."
                 }
                 #Notoriety Outlaw {
-                    "I can offer thee a room, although it goeth against the 
+                    "I can offer thee a room, although it goeth against the
                         grain to harbor one such as thee.",
                     "Dost thou promise not to harm anyone? In that case, I
                         can offer thee the use of a room to spend the night
@@ -52,7 +52,7 @@
                 }
                 #Notoriety Anonymous {
                     "Despite the difficult times my life now experiences, I can
-                        still offer thee a room--even if thou dost look like a 
+                        still offer thee a room--even if thou dost look like a
                         commoner off the street.",
                     "Rooms, beds, places to sleep the night. Of course I offer
                         them, am I not an _Job_? Or art thou so weary from the road
@@ -77,7 +77,7 @@
             #Attitude Belligerent {
                 #Notoriety Infamous {
                     "I offer rooms and beds for rent--notorious villains are
-                        welcome, although slayings upon the premises are, I 
+                        welcome, although slayings upon the premises are, I
                         fear, extra.",
                     "Thou couldst slay me where I stand for mentioning it, but
                         I offer a place to sleep here in mine inn. And by the
@@ -107,7 +107,7 @@
                     "Given the sorry state of my life, thy custom as one of
                         the guests in mine inn would indeed be a blessing."
                 }
-	    }	
+	    }
 
             #Attitude Neutral, Kindly {
                     "I am the _Job_ here at [getBuilding(getLocation(Actor()))],
@@ -145,8 +145,8 @@
                         under my roof, I could offer thee a most pleasurable
                         night's sleep."
                 }
-            } 
-        }	    
+            }
+        }
     #Sophistication Medium {
 #Key "*job*", "*work*", "*what*do*" {
 		"I am an innkeeper, $milord/milady$.",
@@ -243,8 +243,8 @@
                     "My humble inn is hardly worthy of thee, $milord/milady$,
                         but I can offer thee a room."
                 }
-            } 
-        }	    
+            }
+        }
     }
     #Sophistication Low {
 #Key "*job*", "*work*", "*what*do*" {
@@ -328,8 +328,8 @@
                     "Me inn is pretty bad for th elikes of ye, $milord/milady$,
                         but ye kin have an 'umble room if ye want."
                 }
-            } 
-        }	    
+            }
+        }
     }
-    
+
     // End of fragment

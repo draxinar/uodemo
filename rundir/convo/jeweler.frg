@@ -5,7 +5,7 @@
 
 //
 //
-// 
+//
 // - cwm
 
 
@@ -52,7 +52,7 @@
 "My jewelry is most eye-catching.",
 "My jewelry is the perfect gift for a loved one."
 		}
-#Attitude Goodhearted {              
+#Attitude Goodhearted {
 "My jewelry is highly praised by many noble customers.",
 "My jewelry will greatly enhance the appearance of any lady or gentleman."
 		}
@@ -75,7 +75,7 @@
 #Attitude Wicked {
 		"I sell necklaces, bracelets, earrings, rings or beads."
 		}
-#Attitude Neutral {	
+#Attitude Neutral {
 		"I sell necklaces, bracelets, earrings, rings or beads."
 		}
 #Attitude Goodhearted {
@@ -125,7 +125,7 @@
 "My jewelry is most eye-catching.",
 "My jewelry is the perfect gift for a loved one."
 		}
-#Attitude Goodhearted {              
+#Attitude Goodhearted {
 "My jewelry is highly praised by many noble customers.",
 "My jewelry will greatly enhance the appearance of any lady or gentleman."
 		}
@@ -198,7 +198,7 @@
 "My jewelry is pretty.",
 "My jewelry is the perfect gift for someone."
 		}
-#Attitude Goodhearted {              
+#Attitude Goodhearted {
 "Lotsa noble customers like my jewelry.",
 "My jewelry will look good on anyone."
 		}

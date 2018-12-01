@@ -1,10 +1,10 @@
 // Horse Trader function
 //
 // Keywords:
-// 
 //
 //
-// 
+//
+//
 // - Dab
 
 

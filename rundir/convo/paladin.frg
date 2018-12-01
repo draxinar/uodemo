@@ -4,7 +4,7 @@
 //
 //job, what...do, trouble, virtue, honor
 //provisions, weapons, armor, etc...
-// 
+//
 // - Dab
 
 
@@ -116,9 +116,9 @@
 		"Aye, I can help thee learn to improve thy martial skills, if thou might donate so that I can carry on the work of Virtue.",
 		"If thou will donate to the cause of Virtue, I can teach thee what thou wishes concerning the martial skills.",
 		"Instruction in the skills of battle can be strenuous, but it looks like thou can handle it. A bit of coin to help the causes of Virtue would be needed though."
-			}		
 			}
-			
+			}
+
 #Sophistication Medium {
 
 #KEY "*Provisions*" {

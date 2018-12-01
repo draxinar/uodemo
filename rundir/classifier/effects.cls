@@ -7,30 +7,30 @@ effectlist "scrolls" = { "birds eye" "clumsy" "create food" "feeblemind" "heal" 
 						"blade spirits" "dispel field" "incognito" "magic reflection" "mind blast" "paralyze" "poison field" "summon creature"
 						"dispel" "energy bolt" "explosion" "invisibility" "mark" "mass curse" "paralyzation field" "reveal"
 						"chain lightning" "energy field" "flamestrike" "gate travel" "mana vampire" "mass dispel" "meteor swarm" "polymorph"
-						"earthquake" "energy vortex" "resurrection" "summon air elemental" "summon daemon" "summon earth elemental" 
-						"summon fire elemental" "summon water elemental" }; 
+						"earthquake" "energy vortex" "resurrection" "summon air elemental" "summon daemon" "summon earth elemental"
+						"summon fire elemental" "summon water elemental" };
 
 effectlist "armor defense increasers" = { "armor defense 1" "armor defense 2"	"armor defense 3"
 						"armor defense 4" "armor defense 5" } ;
-effectlist "weapon damage increasers" = { "weapon damage 1" "weapon damage 2" "weapon damage 3"	"weapon damage 4" 
+effectlist "weapon damage increasers" = { "weapon damage 1" "weapon damage 2" "weapon damage 3"	"weapon damage 4"
 								"weapon damage 5" } ;
 effectlist "weapon skill increasers" = { "weapon skill 1" "weapon skill 2" "weapon skill 3" "weapon skill 4" "weapon skill 5" } ;
 effectlist "durability effects" = { "durability 1" "durability 2" "durability 3" "durability 4"	"durability 5" };
 
-effectlist "useables" = { "use birds eye" "use clumsy" "use feeblemind" "use weaken" "use heal"  
-							"use greater heal" "use agility" "use cunning" "use strength" "use harm" "use protection" 
-							"use curse" "use bless" "use teleport" "use cure" "use mana drain" "use paralyze" 
-							"use summon creature" "use summon aire" "use summon daem" "use summon earth" "use summon fire" 
+effectlist "useables" = { "use birds eye" "use clumsy" "use feeblemind" "use weaken" "use heal"
+							"use greater heal" "use agility" "use cunning" "use strength" "use harm" "use protection"
+							"use curse" "use bless" "use teleport" "use cure" "use mana drain" "use paralyze"
+							"use summon creature" "use summon aire" "use summon daem" "use summon earth" "use summon fire"
 							"use summon water" "use invisibility" "use restoration" } ;
-effectlist "useons" = { "useon clumsy" "useon heal" "useon greater heal" "useon feeblemind" "useon magic arrow" 
+effectlist "useons" = { "useon clumsy" "useon heal" "useon greater heal" "useon feeblemind" "useon magic arrow"
 							"useon weaken" "useon harm" "useon fireball" "useon lightning" "useon mana drain" "useon identify"};
-effectlist "wearables" = { "wear clumsy" "wear feeblemind" "wear weaken" "wear agility" "wear cunning" 
-							"wear protection" "wear strength" "wear curse" "wear light" "wear birds eye" "wear bless"	
-							"wear magic reflect" "wear invisibility" };	 
+effectlist "wearables" = { "wear clumsy" "wear feeblemind" "wear weaken" "wear agility" "wear cunning"
+							"wear protection" "wear strength" "wear curse" "wear light" "wear birds eye" "wear bless"
+							"wear magic reflect" "wear invisibility" };
 
-effectlist "weapon effects" = { "hit clumsy" "hit feeblemind" "hit magic arrow" "hit weaken" "hit harm" 
-							"hit fireball" "hit curse" "hit lightning" "hit mana drain" "hit paralyze" };				
-							 
+effectlist "weapon effects" = { "hit clumsy" "hit feeblemind" "hit magic arrow" "hit weaken" "hit harm"
+							"hit fireball" "hit curse" "hit lightning" "hit mana drain" "hit paralyze" };
+
 
 
 // *** ARTIFACT TEMPLATES ***
@@ -549,7 +549,7 @@ itemeffect "useon clumsy" =
 	3
 	300
 	{ useonclmsy }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -561,7 +561,7 @@ itemeffect "useon identify" =
 	3
 	300
 	{ identifyeffect }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -575,7 +575,7 @@ itemeffect "useon heal" =
 	3
 	300
 	{ useonheal }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -587,7 +587,7 @@ itemeffect "useon feeblemind" =
 	3
 	300
 	{ useonfblmd }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -599,7 +599,7 @@ itemeffect "useon weaken" =
 	3
 	300
 	{ useonweak }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -611,7 +611,7 @@ itemeffect "useon magarrow" =
 	3
 	300
 	{ useonmarrw }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -623,7 +623,7 @@ itemeffect "useon harm" =
 	6
 	600
 	{ useonharm }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -635,7 +635,7 @@ itemeffect "useon fireball" =
 	9
 	900
 	{ useonfball }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -647,7 +647,7 @@ itemeffect "useon greater heal" =
 	15
 	1500
 	{ useongheal }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -659,8 +659,8 @@ itemeffect "useon lightning" =
 	15
 	1500
 	{ useonltng }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
-					"weapon skill increasers" "durability effects" "scrolls" } 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
+					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
 itemeffect "useon mana drain" =
@@ -671,11 +671,11 @@ itemeffect "useon mana drain" =
 	15
 	1500
 	{ useonmdran }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
- 
+
 // ***************** Spell Effects - Weapon Effects ********************
 itemeffect "wear clumsy" =
 	{
@@ -943,11 +943,11 @@ itemeffect "bird's eye"	=
 	3
 	3
 	{ birdi }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
-itemeffect "clumsy"	= 
+itemeffect "clumsy"	=
 	{
 	""
 	"clumsiness"
@@ -955,11 +955,11 @@ itemeffect "clumsy"	=
 	3
 	3
 	{ clumsy }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
-itemeffect "create food" = 
+itemeffect "create food" =
 	{
 	""
 	"create food"
@@ -967,11 +967,11 @@ itemeffect "create food" =
 	3
 	3
 	{ creatfod }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
-itemeffect "feeblemind" = 
+itemeffect "feeblemind" =
 	{
 	""
 	"feeblemindedness"
@@ -979,11 +979,11 @@ itemeffect "feeblemind" =
 	3
 	3
 	{ feblmind }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
-itemeffect "heal"	= 
+itemeffect "heal"	=
 	{
 	""
 	"healing"
@@ -991,11 +991,11 @@ itemeffect "heal"	=
 	3
 	3
 	{ heal }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
-itemeffect "magic arrow" = 
+itemeffect "magic arrow" =
 	{
 	""
 	"magic arrow"
@@ -1003,11 +1003,11 @@ itemeffect "magic arrow" =
 	3
 	3
 	{ magarrow }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
-itemeffect "night sight" = 
+itemeffect "night sight" =
 	{
 	""
 	"night sight"
@@ -1015,11 +1015,11 @@ itemeffect "night sight" =
 	3
 	3
 	{ nitesite }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
-itemeffect "weaken"	= 
+itemeffect "weaken"	=
 	{
 	""
 	"weakness"
@@ -1027,11 +1027,11 @@ itemeffect "weaken"	=
 	3
 	3
 	{ weak }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
-itemeffect "agility" = 
+itemeffect "agility" =
 	{
 	""
 	"agility"
@@ -1039,11 +1039,11 @@ itemeffect "agility" =
 	6
 	6
 	{ agility }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
-itemeffect "cunning" = 
+itemeffect "cunning" =
 	{
 	""
 	"cunning"
@@ -1051,11 +1051,11 @@ itemeffect "cunning" =
 	6
 	6
 	{ cunning }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
-itemeffect "cure"	= 
+itemeffect "cure"	=
 	{
 	""
 	"cure"
@@ -1063,7 +1063,7 @@ itemeffect "cure"	=
 	6
 	6
 	{ cure }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1075,7 +1075,7 @@ itemeffect "harm"	=
 	6
 	6
 	{ harm }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1087,7 +1087,7 @@ itemeffect "magic trap"	=
 	6
 	6
 	{ magctrap }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1099,7 +1099,7 @@ itemeffect "magic untrap"	=
 	6
 	6
 	{ mguntrap }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1111,7 +1111,7 @@ itemeffect "protection"	=
 	6
 	6
 	{ protect }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1123,7 +1123,7 @@ itemeffect "strength"	=
 	6
 	6
 	{ strength }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1135,7 +1135,7 @@ itemeffect "bless" =
 	9
 	9
 	{ bless }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1147,7 +1147,7 @@ itemeffect "fireball"	=
 	9
 	9
 	{ fireball }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1159,7 +1159,7 @@ itemeffect "magic lock"	=
 	9
 	9
 	{ magclock }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1171,7 +1171,7 @@ itemeffect "poison"	=
 	9
 	9
 	{ poison }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1183,7 +1183,7 @@ itemeffect "telekinesis" =
 	9
 	9
 	{ telknsis }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1195,7 +1195,7 @@ itemeffect "teleport"	=
 	9
 	9
 	{ teleport }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1207,7 +1207,7 @@ itemeffect "unlock"	=
 	9
 	9
 	{ unlock }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1219,7 +1219,7 @@ itemeffect "wall of stone" =
 	9
 	9
 	{ wallston }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1231,7 +1231,7 @@ itemeffect "archcure"	=
 	15
 	15
 	{ archcure }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1243,7 +1243,7 @@ itemeffect "archprotection"	=
 	15
 	15
 	{ aprotect }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1255,7 +1255,7 @@ itemeffect "curse" =
 	15
 	15
 	{ curse }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1267,7 +1267,7 @@ itemeffect "fire field"	=
 	15
 	15
 	{ firefild }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1279,7 +1279,7 @@ itemeffect "greater heal"	=
 	15
 	15
 	{ grtheal }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1291,7 +1291,7 @@ itemeffect "lightning" =
 	15
 	15
 	{ lightng }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1303,7 +1303,7 @@ itemeffect "mana drain"	=
 	15
 	15
 	{ manadran }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1315,7 +1315,7 @@ itemeffect "recall"	=
 	15
 	15
 	{ recall }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1327,7 +1327,7 @@ itemeffect "blade spirits" =
 	24
 	24
 	{ bldsprts }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1339,7 +1339,7 @@ itemeffect "dispel field"	=
 	24
 	24
 	{ dsplfild }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1351,7 +1351,7 @@ itemeffect "incognito" =
 	24
 	24
 	{ incognto }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1363,7 +1363,7 @@ itemeffect "magic reflection"	=
 	24
 	24
 	{ magrflct }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1375,7 +1375,7 @@ itemeffect "mind blast"	=
 	24
 	24
 	{ mindblst }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1387,7 +1387,7 @@ itemeffect "paralyze"	=
 	24
 	24
 	{ paralyze }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1399,7 +1399,7 @@ itemeffect "poison field"	=
 	24
 	24
 	{ posnfild }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1411,7 +1411,7 @@ itemeffect "summon creature" =
 	24
 	24
 	{ summoncr }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1423,7 +1423,7 @@ itemeffect "dispel"	=
 	39
 	39
 	{ dispel }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1435,7 +1435,7 @@ itemeffect "energy bolt" =
 	39
 	39
 	{ nrgybolt }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1447,7 +1447,7 @@ itemeffect "explosion" =
 	39
 	39
 	{ exploson }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1459,7 +1459,7 @@ itemeffect "invisibility"	=
 	39
 	39
 	{ invis }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1471,7 +1471,7 @@ itemeffect "mark"	=
 	39
 	39
 	{ mark }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1483,7 +1483,7 @@ itemeffect "mass curse"	=
 	39
 	39
 	{ mascurse }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1495,7 +1495,7 @@ itemeffect "paralyzation field"	=
 	39
 	39
 	{ parafild }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1507,7 +1507,7 @@ itemeffect "reveal"	=
 	39
 	39
 	{ reveal }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1519,7 +1519,7 @@ itemeffect "chain lightning" =
 	63
 	63
 	{ chainltg }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1531,7 +1531,7 @@ itemeffect "energy field"	=
 	63
 	63
 	{ nrgyfild }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1543,7 +1543,7 @@ itemeffect "flamestrike" =
 	63
 	63
 	{ flamstrk }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1555,7 +1555,7 @@ itemeffect "gate travel" =
 	63
 	63
 	{ gatetrvl }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1567,7 +1567,7 @@ itemeffect "mana vampire"	=
 	63
 	63
 	{ manavamp }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1579,7 +1579,7 @@ itemeffect "mass dispel" =
 	63
 	63
 	{ massdspl }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1591,7 +1591,7 @@ itemeffect "meteor swarm"	=
 	63
 	63
 	{ meteor }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1603,7 +1603,7 @@ itemeffect "polymorph" =
 	63
 	63
 	{ polymrph }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1615,7 +1615,7 @@ itemeffect "earthquake"	=
 	102
 	102
 	{ earthquk }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1627,7 +1627,7 @@ itemeffect "energy vortex" =
 	102
 	102
 	{ nrgyvrts }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1639,55 +1639,55 @@ itemeffect "resurrection"	=
 	102
 	102
 	{ resurect }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
 itemeffect "summon air elemental"	=
 	{
 	""
-	"air elemental summoning"	
+	"air elemental summoning"
 	""
 	102
 	102
 	{ sumaire }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
 itemeffect "summon daemon" =
 	{
 	""
-	"daemon summoning" 
+	"daemon summoning"
 	""
 	102
 	102
 	{ sumdaem }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
 itemeffect "summon earth elemental"	=
 	{
 	""
-	"earth elemental summoning"	
+	"earth elemental summoning"
 	""
 	102
 	102
 	{ sumearth }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
 itemeffect "summon fire elemental" =
 	{
 	""
-	"fire elemental summoning" 
+	"fire elemental summoning"
 	""
 	102
 	102
 	{ sumfire }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
 
@@ -1699,7 +1699,7 @@ itemeffect "summon water elemental"	=
 	102
 	102
 	{ sumh2o }
-	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers" 
+	{ "useons" "wearables" "useables" "armor defense increasers" "weapon damage increasers"
 					"weapon skill increasers" "durability effects" "scrolls" }
 	};
-	
+

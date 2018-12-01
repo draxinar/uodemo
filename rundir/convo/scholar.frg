@@ -4,7 +4,7 @@
 // job, scholar
 //
 //
-// 
+//
 // - cwm
 
 
@@ -26,7 +26,7 @@
 	}
 	}
 #KEY "*relvinian*" {
-	"Relivinian was a mage driven mad by the Daemons he attempted to control. 
+	"Relivinian was a mage driven mad by the Daemons he attempted to control.
 He became so afraid that others were attempting to steal his research that he fled Britain and drew upon his powers to create a magical maze pulled from all areas of the world to protect himself from watchful eyes.",
 	"Relvinian is an elf-spawn from the old days of Britannia before the coming of Exodus. He grew in power soon after the destruction of Exodus, but vanished mysteriously ages ago.",
 	"It is said that Relvinian's goal was to summon Daemons to serve as slaves to the people of Britannia. As thou might suspect, his foolish venture went gravely wrong."
@@ -34,7 +34,7 @@ He became so afraid that others were attempting to steal his research that he fl
 #KEY "*wisdom*", "*knowledge*" {
 	"I read books to gain wisdom from others... to learn things that men before me have learned.",
 	"Wisdom and knowledge can be gained from the written words of others."
-	} 
+	}
 #KEY "*scholar*" {
 #Attitude Wicked {
 	"A scholar is one who reads books. It would not be surprising if thou art unfamiliar with the concept.",
@@ -66,7 +66,7 @@ He became so afraid that others were attempting to steal his research that he fl
 	}
 	}
 #KEY "*relvinian*"  {
-	"Relivinian was a mage driven mad by the Daemons he attempted to control. 
+	"Relivinian was a mage driven mad by the Daemons he attempted to control.
 He became so afraid that others were attempting to steal his research that he fled Britain and drew upon his powers to create a magical maze pulled from all areas of the world to protect himself from watchful eyes.",
 	"Relvinian is an elf-spawn from the old days of Britannia before the coming of Exodus. He grew in power soon after the destruction of Exodus, but vanished mysteriously ages ago.",
 	"It is said that Relvinian's goal was to summon Daemons to serve as slaves to the people of Britannia. As thou might suspect, his foolish venture went gravely wrong."

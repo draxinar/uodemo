@@ -3,8 +3,8 @@
 // Keywords:
 // what*do*do, job, train, animal, cat, dog, horse
 //
-// whip saddle trainer 
-// 
+// whip saddle trainer
+//
 // - cwm, (jls 4.7.97)
 
 
@@ -127,7 +127,7 @@
         "Cats need naught from humans. They are companion only to those who they truly care for.",
         "Windowsills and hearth rugs look painfully empty without a cat lying on them."
 }
-} 
+}
 #KEY "*horse*" {
 #Attitude Wicked {
         "The first thing one must understand is that the horse is a stupid creature.",
@@ -145,7 +145,7 @@
 	"Horses have been glorified in legend since man first learned to ride them. Surely there is no more noble a beast.",
         "When both horse and rider are experienced, the signals that pass between them are invisible to an observer.",
         "Methinks there exists no creature more beautiful and more willing to serve man than the horse.",
-        "I have yet to meet a horse that could not be ridden. Training them requires only a modicum of patience and gentleness." 
+        "I have yet to meet a horse that could not be ridden. Training them requires only a modicum of patience and gentleness."
 }
 }
 }
@@ -267,7 +267,7 @@
         "Cats need naught from humans. They are companion only to those who they truly care for.",
         "Windowsills and hearth rugs look painfully empty without a cat lying on them."
 }
-} 
+}
 #KEY "*horse*" {
 #Attitude Wicked {
         "The first thing one must understand is that the horse is a stupid creature.",
@@ -285,7 +285,7 @@
 	"Horses have been glorified in legend since man first learned to ride them. Surely there is no more noble a beast.",
         "When both horse and rider are experienced, the signals that pass between them are invisible to an observer.",
         "Methinks there exists no creature more beautiful and more willing to serve man than the horse.",
-        "I have yet to meet a horse that could not be ridden. Training them requires only a modicum of patience and gentleness." 
+        "I have yet to meet a horse that could not be ridden. Training them requires only a modicum of patience and gentleness."
 }
 }
 }

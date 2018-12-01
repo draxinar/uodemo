@@ -4,7 +4,7 @@
 // job, gypsy, thief, steal
 //
 // leash, wanderer, fortune?
-// 
+//
 // - cwm
 
 

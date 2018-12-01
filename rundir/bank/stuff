@@ -183,12 +183,12 @@ template.1554:<frequency      333>
 template.1555:<frequency      20>
 template.1556:<frequency   30>
 template.1557:<frequency    100>
-template.1557:<eq           100522 0 0 -1 AT  1 -1 0 > # orccap 
+template.1557:<eq           100522 0 0 -1 AT  1 -1 0 > # orccap
 template.1557:<eq           100538 0 0 -1 AT  2  2 0 > # orc
 template.1557:<eq           100538 0 0 -1 AT  2 -2 0 > # orc
 template.1557:<eq           100538 0 0 -1 AT -2  2 0 > # orc
 template.1557:<eq           100538 0 0 -1 AT -2 -2 0 > # orc
-template.1557:<eq           100528 0 0 -1 AT -3 -3 0 > # ettin 	   
+template.1557:<eq           100528 0 0 -1 AT -3 -3 0 > # ettin
 template.1558:<frequency    100>
 template.1558:<eq           200112 0 0 -1 AT  0  0 0 poi_cleanup> # tent
 template.1558:<eq             4012 0 0  1 AT  0  7 0 poi_cleanup> # fire ring
@@ -196,10 +196,10 @@ template.1558:<eq             3555 0 0  1 AT  0  7 0 poi_cleanup> # campfire
 template.1558:<eq           { 101590 1 101591 1 0 3 } 0 0 -1 AT 1 1 0> # possible prisoner
 template.1558:<eq             2420 0 0  1 AT  0  7 0 poi_cleanup> # pot
 template.1558:<eq             4334 0 0  1 AT  0  0 0 poi_cleanup> # garbage
-template.1558:<eq           100535 0 0 -1 AT  4  4 0 poi_cleanup> # lizardman 
-template.1558:<eq           100535 0 0 -1 AT  4 -4 0 poi_cleanup> # lizardman 
-template.1558:<eq           100535 0 0 -1 AT -4  4 0 poi_cleanup> # lizardman 
-template.1558:<eq           100535 0 0 -1 AT -4 -4 0 poi_cleanup> # lizardman 
+template.1558:<eq           100535 0 0 -1 AT  4  4 0 poi_cleanup> # lizardman
+template.1558:<eq           100535 0 0 -1 AT  4 -4 0 poi_cleanup> # lizardman
+template.1558:<eq           100535 0 0 -1 AT -4  4 0 poi_cleanup> # lizardman
+template.1558:<eq           100535 0 0 -1 AT -4 -4 0 poi_cleanup> # lizardman
 template.1558:<eq             1055 0 0  1 AT  5  5 0 poi_cleanup> #gruesome standard
 template.1558:<eq             1065 0 0  1 AT  5 -4 0 poi_cleanup> #gruesome standard
 template.1558:<eq             1056 0 0  1 AT -4  5 0 poi_cleanup> #gruesome standard
@@ -235,9 +235,9 @@ template.1561:<eq             3555 0 0  1 AT  0  7 0 poi_cleanup> # campfire
 template.1561:<eq             2420 0 0  1 AT  0  7 0 poi_cleanup> # pot
 template.1561:<eq             4334 0 0  1 AT  0  0 0 poi_cleanup> # garbage
 template.1561:<eq           { 101594 1 101595 1 0 3 } 0 0 -1 AT 1 1 0> # possible prisoner
-template.1561:<eq           100522 0 0 -1 AT  4  4 0 poi_cleanup> # orc captain 
+template.1561:<eq           100522 0 0 -1 AT  4  4 0 poi_cleanup> # orc captain
 template.1561:<eq           100538 0 0 -1 AT  4 -4 0 poi_cleanup> # orc
-template.1561:<eq           100538 0 0 -1 AT -4  4 0 poi_cleanup> # orc 
+template.1561:<eq           100538 0 0 -1 AT -4  4 0 poi_cleanup> # orc
 template.1561:<eq           100538 0 0 -1 AT -4 -4 0 poi_cleanup> # orc
 template.1561:<eq           100538 0 0 -1 AT -4 -4 0 poi_cleanup> # orc
 template.1561:<eq             1055 0 0  1 AT  5  5 0 poi_cleanup> #gruesome standard
@@ -259,7 +259,7 @@ template.1563:<eq           100561 0 0 -1 AT  4 -4 0> # ratman
 template.1563:<eq           100561 0 0 -1 AT -4  4 0> # ratman
 template.1563:<eq           100561 0 0 -1 AT -4 -4 0> # ratman
 template.1570:<frequency    100>
-template.1570:<req           200123 0 0 -1 AT  0  0 0 poi_cleanup> # tower 
+template.1570:<req           200123 0 0 -1 AT  0  0 0 poi_cleanup> # tower
 template.1570:<eq           4628 0 0 -1 AT  2  3  6 poi_cleanup> pentagram piece
 template.1570:<eq           4629 0 0 -1 AT  2  2  6 poi_cleanup> pentagram piece
 template.1570:<eq           4622 0 0 -1 AT  2  1  6 poi_cleanup> pentagram piece
@@ -274,17 +274,17 @@ template.1570:<eq           6665 0 0 -1 AT -1 -4  6 poi_cleanup> skeleton
 template.1570:<eq           6661 0 0 -1 AT -1 -6  6 poi_cleanup> skeleton
 template.1570:<eq           6658 0 0 -1 AT  3 -6  6 poi_cleanup> skeleton
 template.1570:<eq           6659 0 0 -1 AT  6 -6  6 poi_cleanup> skeleton
-template.1570:<eq           5645 0 0 -1 AT  2  5 26 poi_cleanup> curtain 
-template.1570:<eq           5645 0 0 -1 AT  2  3 26 poi_cleanup> curtain 
-template.1570:<eq           5645 0 0 -1 AT  2  2 26 poi_cleanup> curtain 
-template.1570:<eq           5645 0 0 -1 AT  2  1 26 poi_cleanup> curtain 
-template.1570:<eq           5645 0 0 -1 AT  2  0 26 poi_cleanup> curtain 
-template.1570:<eq           5645 0 0 -1 AT  2 -1 26 poi_cleanup> curtain 
-template.1570:<eq           5645 0 0 -1 AT  2 -2 26 poi_cleanup> curtain 
-template.1570:<eq           5645 0 0 -1 AT  2 -3 26 poi_cleanup> curtain 
-template.1570:<eq           5645 0 0 -1 AT  2 -4 26 poi_cleanup> curtain 
-template.1570:<eq           5645 0 0 -1 AT  2 -5 26 poi_cleanup> curtain 
-template.1570:<eq           5645 0 0 -1 AT  2 -6 26 poi_cleanup> curtain 
+template.1570:<eq           5645 0 0 -1 AT  2  5 26 poi_cleanup> curtain
+template.1570:<eq           5645 0 0 -1 AT  2  3 26 poi_cleanup> curtain
+template.1570:<eq           5645 0 0 -1 AT  2  2 26 poi_cleanup> curtain
+template.1570:<eq           5645 0 0 -1 AT  2  1 26 poi_cleanup> curtain
+template.1570:<eq           5645 0 0 -1 AT  2  0 26 poi_cleanup> curtain
+template.1570:<eq           5645 0 0 -1 AT  2 -1 26 poi_cleanup> curtain
+template.1570:<eq           5645 0 0 -1 AT  2 -2 26 poi_cleanup> curtain
+template.1570:<eq           5645 0 0 -1 AT  2 -3 26 poi_cleanup> curtain
+template.1570:<eq           5645 0 0 -1 AT  2 -4 26 poi_cleanup> curtain
+template.1570:<eq           5645 0 0 -1 AT  2 -5 26 poi_cleanup> curtain
+template.1570:<eq           5645 0 0 -1 AT  2 -6 26 poi_cleanup> curtain
 template.1570:<eq           5646 0 0 -1 AT  2 -6 26 poi_cleanup> curtain
 template.1570:<eq           5646 0 0 -1 AT  3 -6 26 poi_cleanup> curtain
 template.1570:<eq           5646 0 0 -1 AT  4 -6 26 poi_cleanup> curtain
@@ -316,7 +316,7 @@ template.1570:<eq           { 101582 1 101583 1 } 0 0 -1 AT 2 0 66> prisoner
 template.1570:<eq           100549 0 0 -1 AT 2 3 67 poi_cleanup>
 template.1570:<eq           100549 0 0 -1 AT 3 2 67 poi_cleanup>
 template.1571:<frequency    100>
-template.1571:<req           200123 0 0 -1 AT  0  0 0 poi_cleanup> # tower 
+template.1571:<req           200123 0 0 -1 AT  0  0 0 poi_cleanup> # tower
 template.1571:<eq           4628 0 0 -1 AT  2  3  6 poi_cleanup> pentagram piece
 template.1571:<eq           4629 0 0 -1 AT  2  2  6 poi_cleanup> pentagram piece
 template.1571:<eq           4622 0 0 -1 AT  2  1  6 poi_cleanup> pentagram piece
@@ -327,17 +327,17 @@ template.1571:<eq           4626 0 0 -1 AT  4  3  6 poi_cleanup> pentagram piece
 template.1571:<eq           4625 0 0 -1 AT  4  2  6 poi_cleanup> pentagram piece
 template.1571:<eq           4624 0 0 -1 AT  4  1  6 poi_cleanup> pentagram piece
 template.1571:<eq           100076 0 0 -1 AT 3 2 7 poi_cleanup>
-template.1571:<eq           5645 0 0 -1 AT  2  5 26 poi_cleanup> curtain 
-template.1571:<eq           5645 0 0 -1 AT  2  3 26 poi_cleanup> curtain 
-template.1571:<eq           5645 0 0 -1 AT  2  2 26 poi_cleanup> curtain 
-template.1571:<eq           5645 0 0 -1 AT  2  1 26 poi_cleanup> curtain 
-template.1571:<eq           5645 0 0 -1 AT  2  0 26 poi_cleanup> curtain 
-template.1571:<eq           5645 0 0 -1 AT  2 -1 26 poi_cleanup> curtain 
-template.1571:<eq           5645 0 0 -1 AT  2 -2 26 poi_cleanup> curtain 
-template.1571:<eq           5645 0 0 -1 AT  2 -3 26 poi_cleanup> curtain 
-template.1571:<eq           5645 0 0 -1 AT  2 -4 26 poi_cleanup> curtain 
-template.1571:<eq           5645 0 0 -1 AT  2 -5 26 poi_cleanup> curtain 
-template.1571:<eq           5645 0 0 -1 AT  2 -6 26 poi_cleanup> curtain 
+template.1571:<eq           5645 0 0 -1 AT  2  5 26 poi_cleanup> curtain
+template.1571:<eq           5645 0 0 -1 AT  2  3 26 poi_cleanup> curtain
+template.1571:<eq           5645 0 0 -1 AT  2  2 26 poi_cleanup> curtain
+template.1571:<eq           5645 0 0 -1 AT  2  1 26 poi_cleanup> curtain
+template.1571:<eq           5645 0 0 -1 AT  2  0 26 poi_cleanup> curtain
+template.1571:<eq           5645 0 0 -1 AT  2 -1 26 poi_cleanup> curtain
+template.1571:<eq           5645 0 0 -1 AT  2 -2 26 poi_cleanup> curtain
+template.1571:<eq           5645 0 0 -1 AT  2 -3 26 poi_cleanup> curtain
+template.1571:<eq           5645 0 0 -1 AT  2 -4 26 poi_cleanup> curtain
+template.1571:<eq           5645 0 0 -1 AT  2 -5 26 poi_cleanup> curtain
+template.1571:<eq           5645 0 0 -1 AT  2 -6 26 poi_cleanup> curtain
 template.1571:<eq           5646 0 0 -1 AT  2 -6 26 poi_cleanup> curtain
 template.1571:<eq           5646 0 0 -1 AT  3 -6 26 poi_cleanup> curtain
 template.1571:<eq           5646 0 0 -1 AT  4 -6 26 poi_cleanup> curtain
@@ -363,20 +363,20 @@ template.1571:<eq           { 101584 1 101584 1 } 0 0 -1 AT 2 0 66> prisoner
 template.1571:<eq           100076 0 0 -1 AT 2 3 67 poi_cleanup>
 template.1571:<eq           100076 0 0 -1 AT 3 2 67 poi_cleanup>
 template.1572:<frequency    100>
-template.1572:<req           200123 0 0 -1 AT  0  0 0 poi_cleanup> # tower 
+template.1572:<req           200123 0 0 -1 AT  0  0 0 poi_cleanup> # tower
 template.1572:<eq           100054 0 0 -1 AT 3 2 7 poi_cleanup>
-template.1572:<eq           100054 0 0 -1 AT 6 -6  6 poi_cleanup> 
-template.1572:<eq           5645 0 0 -1 AT  2  5 26 poi_cleanup> curtain 
-template.1572:<eq           5645 0 0 -1 AT  2  3 26 poi_cleanup> curtain 
-template.1572:<eq           5645 0 0 -1 AT  2  2 26 poi_cleanup> curtain 
-template.1572:<eq           5645 0 0 -1 AT  2  1 26 poi_cleanup> curtain 
-template.1572:<eq           5645 0 0 -1 AT  2  0 26 poi_cleanup> curtain 
-template.1572:<eq           5645 0 0 -1 AT  2 -1 26 poi_cleanup> curtain 
-template.1572:<eq           5645 0 0 -1 AT  2 -2 26 poi_cleanup> curtain 
-template.1572:<eq           5645 0 0 -1 AT  2 -3 26 poi_cleanup> curtain 
-template.1572:<eq           5645 0 0 -1 AT  2 -4 26 poi_cleanup> curtain 
-template.1572:<eq           5645 0 0 -1 AT  2 -5 26 poi_cleanup> curtain 
-template.1572:<eq           5645 0 0 -1 AT  2 -6 26 poi_cleanup> curtain 
+template.1572:<eq           100054 0 0 -1 AT 6 -6  6 poi_cleanup>
+template.1572:<eq           5645 0 0 -1 AT  2  5 26 poi_cleanup> curtain
+template.1572:<eq           5645 0 0 -1 AT  2  3 26 poi_cleanup> curtain
+template.1572:<eq           5645 0 0 -1 AT  2  2 26 poi_cleanup> curtain
+template.1572:<eq           5645 0 0 -1 AT  2  1 26 poi_cleanup> curtain
+template.1572:<eq           5645 0 0 -1 AT  2  0 26 poi_cleanup> curtain
+template.1572:<eq           5645 0 0 -1 AT  2 -1 26 poi_cleanup> curtain
+template.1572:<eq           5645 0 0 -1 AT  2 -2 26 poi_cleanup> curtain
+template.1572:<eq           5645 0 0 -1 AT  2 -3 26 poi_cleanup> curtain
+template.1572:<eq           5645 0 0 -1 AT  2 -4 26 poi_cleanup> curtain
+template.1572:<eq           5645 0 0 -1 AT  2 -5 26 poi_cleanup> curtain
+template.1572:<eq           5645 0 0 -1 AT  2 -6 26 poi_cleanup> curtain
 template.1572:<eq           5646 0 0 -1 AT  2 -6 26 poi_cleanup> curtain
 template.1572:<eq           5646 0 0 -1 AT  3 -6 26 poi_cleanup> curtain
 template.1572:<eq           5646 0 0 -1 AT  4 -6 26 poi_cleanup> curtain
@@ -399,10 +399,10 @@ template.1573:<eq             3555 0 0  1 AT  0  7 0 poi_cleanup> # campfire
 template.1573:<eq             2420 0 0  1 AT  0  7 0 poi_cleanup> # pot
 template.1573:<eq             4334 0 0  1 AT  0  0 0 poi_cleanup> # garbage
 template.1573:<eq           { 101596 1 101597 1 0 3 } 0 0 -1 AT 1 1 0> # possible prisoner
-template.1573:<eq           { 100043 1 101043 1 } 0 0 -1 AT  4  4 0 poi_cleanup> # gypsy 
-template.1573:<eq           { 100043 1 101043 1 } 0 0 -1 AT  4 -4 0 poi_cleanup> # gypsy 
-template.1573:<eq           { 100043 1 101043 1 } 0 0 -1 AT -4  4 0 poi_cleanup> # gypsy 
-template.1573:<eq           { 100043 1 101043 1 } 0 0 -1 AT -4 -4 0 poi_cleanup> # gypsy 
+template.1573:<eq           { 100043 1 101043 1 } 0 0 -1 AT  4  4 0 poi_cleanup> # gypsy
+template.1573:<eq           { 100043 1 101043 1 } 0 0 -1 AT  4 -4 0 poi_cleanup> # gypsy
+template.1573:<eq           { 100043 1 101043 1 } 0 0 -1 AT -4  4 0 poi_cleanup> # gypsy
+template.1573:<eq           { 100043 1 101043 1 } 0 0 -1 AT -4 -4 0 poi_cleanup> # gypsy
 template.1573:<eq           101525 0 0 -1 AT  2  2 0 poi_cleanup> # average goodie crate
 template.1573:<eq           101530 0 0 -1 AT -2 -2 0 poi_cleanup> # rich goodie crate
 template.1574:<frequency    100>
@@ -411,51 +411,51 @@ template.1574:<eq             3555 0 0  1 AT  0  7 0 poi_cleanup> # campfire
 template.1574:<eq             2420 0 0  1 AT  0  7 0 poi_cleanup> # pot
 template.1574:<eq             4334 0 0  1 AT  0  0 0 poi_cleanup> # garbage
 template.1574:<eq           { 101588 1 101589 1 0 3 } 0 0 -1 AT 1 1 0> # possible prisoner
-template.1574:<eq           { 100040 1 101040 1 } 0 0 -1 AT  4  4 0 poi_cleanup> # brigand 
-template.1574:<eq           { 100040 1 101040 1 } 0 0 -1 AT  4 -4 0 poi_cleanup> # brigand 
-template.1574:<eq           { 100040 1 101040 1 } 0 0 -1 AT -4  4 0 poi_cleanup> # brigand 
+template.1574:<eq           { 100040 1 101040 1 } 0 0 -1 AT  4  4 0 poi_cleanup> # brigand
+template.1574:<eq           { 100040 1 101040 1 } 0 0 -1 AT  4 -4 0 poi_cleanup> # brigand
+template.1574:<eq           { 100040 1 101040 1 } 0 0 -1 AT -4  4 0 poi_cleanup> # brigand
 template.1574:<eq           { 100040 1 101040 1 } 0 0 -1 AT -4 -4 0 poi_cleanup> # brigand
 template.1574:<eq           101525 0 0 -1 AT  2  2 0 poi_cleanup> # average goodie crate
 template.1574:<eq           101530 0 0 -1 AT -2 -2 0 poi_cleanup> # rich goodie crate
 template.1575:<frequency    100>
-template.1575:<eq           100508 0 0 -1 AT  0  0 0 poi_cleanup> # bull  
-template.1575:<eq           100508 0 0 -1 AT  4  4 0 poi_cleanup> # cow 
-template.1575:<eq           100508 0 0 -1 AT  4 -4 0 poi_cleanup> # cow 
-template.1575:<eq           100508 0 0 -1 AT -4  4 0 poi_cleanup> # cow 
+template.1575:<eq           100508 0 0 -1 AT  0  0 0 poi_cleanup> # bull
+template.1575:<eq           100508 0 0 -1 AT  4  4 0 poi_cleanup> # cow
+template.1575:<eq           100508 0 0 -1 AT  4 -4 0 poi_cleanup> # cow
+template.1575:<eq           100508 0 0 -1 AT -4  4 0 poi_cleanup> # cow
 template.1575:<eq           100508 0 0 -1 AT -4 -4 0 poi_cleanup> # cow
 template.1576:<frequency    100>
-template.1576:<eq           100576 0 0 -1 AT  4  4 0 poi_cleanup> # stag 
-template.1576:<eq           100510 0 0 -1 AT  4  4 0 poi_cleanup> # doe 
-template.1576:<eq           100510 0 0 -1 AT  4 -4 0 poi_cleanup> # doe 
-template.1576:<eq           100510 0 0 -1 AT -4  4 0 poi_cleanup> # doe 
-template.1576:<eq           100510 0 0 -1 AT -4 -4 0 poi_cleanup> # doe 
+template.1576:<eq           100576 0 0 -1 AT  4  4 0 poi_cleanup> # stag
+template.1576:<eq           100510 0 0 -1 AT  4  4 0 poi_cleanup> # doe
+template.1576:<eq           100510 0 0 -1 AT  4 -4 0 poi_cleanup> # doe
+template.1576:<eq           100510 0 0 -1 AT -4  4 0 poi_cleanup> # doe
+template.1576:<eq           100510 0 0 -1 AT -4 -4 0 poi_cleanup> # doe
 template.1577:<frequency    100>
 template.1577:<eq           { 100078 1 101078 1 } 0 0 -1 AT 0 0 0 poi_cleanup> # shepherd
-template.1577:<eq           100524 0 0 -1 AT  4  4 0 poi_cleanup> # sheep 
-template.1577:<eq           100524 0 0 -1 AT  4 -4 0 poi_cleanup> # sheep 
-template.1577:<eq           100524 0 0 -1 AT -4  4 0 poi_cleanup> # sheep 
+template.1577:<eq           100524 0 0 -1 AT  4  4 0 poi_cleanup> # sheep
+template.1577:<eq           100524 0 0 -1 AT  4 -4 0 poi_cleanup> # sheep
+template.1577:<eq           100524 0 0 -1 AT -4  4 0 poi_cleanup> # sheep
 template.1577:<eq           100524 0 0 -1 AT -4 -4 0 poi_cleanup> # sheep
 template.1578:<frequency    100>
-template.1578:<eq           100505 0 0 -1 AT  0  0 0 poi_cleanup> # wolf 
-template.1578:<eq           100505 0 0 -1 AT  4  4 0 poi_cleanup> # wolf 
-template.1578:<eq           100505 0 0 -1 AT  4 -4 0 poi_cleanup> # wolf 
-template.1578:<eq           100505 0 0 -1 AT -4  4 0 poi_cleanup> # wolf 
-template.1578:<eq           100505 0 0 -1 AT -4 -4 0 poi_cleanup> # wolf 
+template.1578:<eq           100505 0 0 -1 AT  0  0 0 poi_cleanup> # wolf
+template.1578:<eq           100505 0 0 -1 AT  4  4 0 poi_cleanup> # wolf
+template.1578:<eq           100505 0 0 -1 AT  4 -4 0 poi_cleanup> # wolf
+template.1578:<eq           100505 0 0 -1 AT -4  4 0 poi_cleanup> # wolf
+template.1578:<eq           100505 0 0 -1 AT -4 -4 0 poi_cleanup> # wolf
 template.1579:<frequency    75>
-template.1579:<eq           100534 0 0 -1 AT  0  0 0 poi_cleanup> # liche 
-template.1579:<eq           100541 0 0 -1 AT  4  4 0 poi_cleanup> # skeleton 
-template.1579:<eq           100541 0 0 -1 AT  4 -4 0 poi_cleanup> # skeleton 
-template.1579:<eq           100544 0 0 -1 AT -4  4 0 poi_cleanup> # zombie 
+template.1579:<eq           100534 0 0 -1 AT  0  0 0 poi_cleanup> # liche
+template.1579:<eq           100541 0 0 -1 AT  4  4 0 poi_cleanup> # skeleton
+template.1579:<eq           100541 0 0 -1 AT  4 -4 0 poi_cleanup> # skeleton
+template.1579:<eq           100544 0 0 -1 AT -4  4 0 poi_cleanup> # zombie
 template.1579:<eq           100544 0 0 -1 AT -4 -4 0 poi_cleanup> # zombie
 template.1580:<frequency    100>
-template.1580:<eq           100513 0 0 -1 AT  0  0 0 poi_cleanup> # goat  
-template.1580:<eq           100513 0 0 -1 AT  4  4 0 poi_cleanup> # goat  
-template.1580:<eq           100513 0 0 -1 AT  4 -4 0 poi_cleanup> # goat 
-template.1580:<eq           100513 0 0 -1 AT -4  4 0 poi_cleanup> # goat 
+template.1580:<eq           100513 0 0 -1 AT  0  0 0 poi_cleanup> # goat
+template.1580:<eq           100513 0 0 -1 AT  4  4 0 poi_cleanup> # goat
+template.1580:<eq           100513 0 0 -1 AT  4 -4 0 poi_cleanup> # goat
+template.1580:<eq           100513 0 0 -1 AT -4  4 0 poi_cleanup> # goat
 template.1580:<eq           100513 0 0 -1 AT -4 -4 0 poi_cleanup> # goat
 template.1581:<frequency    100>
-template.1581:<eq           100558 0 0 -1 AT  0  0 0 poi_cleanup> # easy mongbat  
-template.1581:<eq           100558 0 0 -1 AT  4  4 0 poi_cleanup> # easy mongbat 
+template.1581:<eq           100558 0 0 -1 AT  0  0 0 poi_cleanup> # easy mongbat
+template.1581:<eq           100558 0 0 -1 AT  4  4 0 poi_cleanup> # easy mongbat
 template.1581:<eq           100558 0 0 -1 AT  4 -4 0 poi_cleanup> # easy mongbat
 template.1581:<eq           100558 0 0 -1 AT -4  4 0 poi_cleanup> # easy mongbat
 template.1581:<eq           100558 0 0 -1 AT -4 -4 0 poi_cleanup> # easy mongbat

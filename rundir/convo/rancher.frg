@@ -4,7 +4,7 @@
 // job, ranch, cow, cattle, horse
 //
 //
-// 
+//
 // - cwm
 
 

@@ -4,7 +4,7 @@
 // job, provision, suppl*, ration, equip, arrow, bolt, pouch, bag, pack, candle, torch, lantern, food, bread, meat, mutton, chicken, bird, ale, wine, liquor, cider, beer, drink, fruit, pear, apple
 //
 //
-// 
+//
 // - cwm
 
 
@@ -50,7 +50,7 @@
 			}
 		}
 		#KEY "*pouch*", "*bag*", "*pack*" {
-			#Attitude Wicked {		
+			#Attitude Wicked {
 				"I have pouches, bags and back packs for sale."
 			}
 			#Attitude Neutral {
@@ -126,8 +126,8 @@
 		}
 		}
 #KEY "*fruit*", "*pear*", "*apple*" {
-#Attitude Wicked {		
-		"I can sell thee fruit.", 
+#Attitude Wicked {
+		"I can sell thee fruit.",
 		"I have pears and apples."
 		}
 #Attitude Neutral {
@@ -184,7 +184,7 @@
 		}
 		}
 #KEY "*pouch*", "*bag*", "*pack*" {
-#Attitude Wicked {		
+#Attitude Wicked {
 "I have pouches, bags and back packs for sale."
 		}
 #Attitude Neutral {
@@ -261,8 +261,8 @@
 		}
 		}
 #KEY "*fruit*", "*pear*", "*apple*" {
-#Attitude Wicked {		
-		"I can sell thee fruit.", 
+#Attitude Wicked {
+		"I can sell thee fruit.",
 		"I have pears and apples."
 		}
 #Attitude Neutral {
@@ -320,7 +320,7 @@
 		}
 		}
 #KEY "*pouch*", "*bag*", "*pack*" {
-#Attitude Wicked {		
+#Attitude Wicked {
 "I got pouches, bags and back packs for sale."
 		}
 #Attitude Neutral {
@@ -397,8 +397,8 @@
 		}
 		}
 #KEY "*fruit*", "*pear*", "*apple*" {
-#Attitude Wicked {		
-		"I can sell thee fruit.", 
+#Attitude Wicked {
+		"I can sell thee fruit.",
 		"I got some pears and apples."
 		}
 #Attitude Neutral {

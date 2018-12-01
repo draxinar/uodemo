@@ -4,7 +4,7 @@
 // job, jail, prison, prisoner, guard, turnkey, keeper
 //
 //
-// 
+//
 // - cwm
 
 
@@ -219,5 +219,5 @@
 		}
 		}
 		}
-		}		
+		}
 

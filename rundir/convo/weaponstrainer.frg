@@ -4,8 +4,8 @@
 //
 //job, what...do
 //
-// 
-// 
+//
+//
 // - Dab
 
 #Fragment Britannia, Job, Britannia_Weaponstrainer {

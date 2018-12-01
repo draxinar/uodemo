@@ -476,7 +476,7 @@
 <resource     desire       5   1    GUARDPOST>
 <@@@ END @@@>
 <7>
-# Healer 
+# Healer
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       HEALER>
@@ -1015,7 +1015,7 @@
 <resource     desire     10  1    HIDE>
 <@@@ END @@@>
 <12>
-# Mage 
+# Mage
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       { MAGIC 0 MAGE 0 } >
@@ -1084,7 +1084,7 @@
 <resource     desire      10  2    NIGHTSHADE>
 <@@@ END @@@>
 <13>
-# Pirate 
+# Pirate
 <type         NORMAL 400>
 <frequency    100>
 <region       { DOCKS 0 CITY_BUCDEN 0 PIRATESMALL 0 PIRATEMEDIUM 0 PIRATELARGE 0 PIRATE 0 } >
@@ -1141,7 +1141,7 @@
 <resource     desire      3  1    SELF>
 <@@@ END @@@>
 <14>
-# Provisioner 
+# Provisioner
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       PROVISIONER>
@@ -1514,7 +1514,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <15>
-# Sailor 
+# Sailor
 <type         NORMAL 400>
 <frequency    100>
 <region       { CUSTOMS 0 DOCKS 0 SAILORSMALL 0 SAILORMEDIUM 0 SAILORLARGE 0 SAILOR 0 } >
@@ -1569,7 +1569,7 @@
 <resource     desire      3  1    SELF>
 <@@@ END @@@>
 <16>
-# Shipwright 
+# Shipwright
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       SHIPWRIGHT>
@@ -1784,7 +1784,7 @@
 <resource     desire     10  1    CLOTH>
 <@@@ END @@@>
 <18>
-# Weaver 
+# Weaver
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       CLOTHIER>
@@ -1872,7 +1872,7 @@
 <resource     desire     10  1    WOOL>
 <@@@ END @@@>
 <19>
-# Tavernkeeper 
+# Tavernkeeper
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       TAVERN>
@@ -2003,7 +2003,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <20>
-# Thief 
+# Thief
 <type         NORMAL 400>
 <frequency    100>
 <region       { THIEF 0 THIEVES 0 CITY 0 } >
@@ -2070,7 +2070,7 @@
 <resource     desire       1  3    JEWELS>
 <@@@ END @@@>
 <21>
-# Tinker 
+# Tinker
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       TINKER>
@@ -2240,7 +2240,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <22>
-# WeaponsTrainer 
+# WeaponsTrainer
 <type         NORMAL 400>
 <frequency    100>
 <region       { WEAPONTRAINERSMALL 0 WEAPONTRAINERMEDIUM 0 WEAPONTRAINERLARGE 0 WEAPONTRAINER 0 } >
@@ -2296,7 +2296,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <23>
-# Weaponsmith 
+# Weaponsmith
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       WEAPONRY>
@@ -2355,7 +2355,7 @@
 <resource     desire      1  1    METAL>
 <@@@ END @@@>
 <24>
-# Carpenter 
+# Carpenter
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       { WOODWORKER 0 CARPENTER 0 } >
@@ -2504,7 +2504,7 @@
 <resource     desire      1  1    WOOD>
 <@@@ END @@@>
 <25>
-# Sculpter 
+# Sculpter
 <type         NORMAL 400>
 <frequency    100>
 <region       { ARTISAN 0 CITY 0 } >
@@ -2556,7 +2556,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <26>
-# Artist 
+# Artist
 <type         NORMAL 400>
 <frequency    100>
 <region       { ARTISAN 0 PAINTER 0 CITY 0 } >
@@ -2609,7 +2609,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <27>
-# Alchemist 
+# Alchemist
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       { MAGE 0 ALCHEMIST 0 } >
@@ -2704,7 +2704,7 @@
 <resource     desire      10  1    MAGIC>
 <@@@ END @@@>
 <28>
-# Glassblower 
+# Glassblower
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       GLASSBLOWER>
@@ -2764,7 +2764,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <29>
-# Bard 
+# Bard
 <type         NORMAL 400>
 <frequency    100>
 <region       { TAVERN 0 CITY 0 BARDSMALL 0 BARDMEDIUM 0 BARDLARGE 0 BARD 0 } >
@@ -2822,7 +2822,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <30>
-# Fisherman 
+# Fisherman
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       { DOCKS 0 FISHING 0 FISHERMAN 0 FISHERMANSMALL 0 FISHERMANMEDIUM 0 FISHERMANLARGE 0 FISHER 0 } >
@@ -2891,7 +2891,7 @@
 <resource     desire     10  1    WATER>
 <@@@ END @@@>
 <31>
-# Waiter 
+# Waiter
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       TAVERN>
@@ -2970,7 +2970,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <32>
-# Animal Trainer 
+# Animal Trainer
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       { STABLES 0 ANIMALTRAINER 0 } >
@@ -3052,7 +3052,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <33>
-# Rancher 
+# Rancher
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       FARM>
@@ -3115,7 +3115,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <34>
-# Cobbler 
+# Cobbler
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       { COBBLER 0 PROVISIONER 0 } >
@@ -3188,7 +3188,7 @@
 <resource     desire     10  1    LEATHER>
 <@@@ END @@@>
 <35>
-# Beggar  
+# Beggar
 <type         NORMAL 400>
 <frequency    100>
 <region       { CITY 0 BEGGARSMALL 0 BEGGARMEDIUM 0 BEGGARLARGE 0 BEGGAR 0 } >
@@ -3246,7 +3246,7 @@
 <resource     desire       1  3    GOLD>
 <@@@ END @@@>
 <36>
-# Scribe 
+# Scribe
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       { ABBEY 0 LIBRARY 0 SCRIBESMALL 0 SCRIBEMEDIUM 0 SCRIBELARGE 0 SCRIBE 0 } >
@@ -3363,7 +3363,7 @@
 <resource     desire     10  1    STONE>
 <@@@ END @@@>
 <38>
-# Mayor 
+# Mayor
 <type         NORMAL 400>
 <frequency    100>
 <region       TOWNHALL>
@@ -3415,7 +3415,7 @@
 <resource     desire     50  1    NOTORIETY>
 <@@@ END @@@>
 <39>
-# Gambler 
+# Gambler
 <type         NORMAL 400>
 <frequency    100>
 <region       { CASINO 0 } >
@@ -3474,7 +3474,7 @@
 <resource     desire      1  1    GAMBLING>
 <@@@ END @@@>
 <40>
-#  Brigand 
+#  Brigand
 <type         NORMAL 400>
 <frequency    100>
 <region       { BRIGANDSMALL 0 BRIGANDMEDIUM 0 BRIGANDLARGE 0 BRIGAND 0 } >
@@ -3535,7 +3535,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <41>
-# Architecht 
+# Architecht
 <type         SHOPKEEPER 400>
 <frequency    200>
 <region       { ARCHITECT 0 TOWNHALL 0 WOODWORKER 0 CARPENTER 0 } >
@@ -3628,7 +3628,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <42>
-#  Mapmaker 
+#  Mapmaker
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       { MAPMAKER 0 SHIPWRIGHT 0 } >
@@ -3713,7 +3713,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <43>
-# Gypsy   
+# Gypsy
 <type         NORMAL 400>
 <frequency    100>
 <region       { CITY 0 GYPSYSMALL 0 GYPSYMEDIUM 0 GYPSYLARGE 0 GYPSY 0 } >
@@ -3772,7 +3772,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <44>
-#  Herbalist 
+#  Herbalist
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       { HERBALIST 0 MAGIC 0 MAGE 0 } >
@@ -3842,7 +3842,7 @@
 <resource     desire       1  1    HERBS>
 <@@@ END @@@>
 <45>
-# Judge 
+# Judge
 <type         NORMAL 400>
 <frequency    100>
 <region       COURT>
@@ -3893,7 +3893,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <46>
-# Cook 
+# Cook
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       TAVERN>
@@ -4012,7 +4012,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <47>
-# Monk 
+# Monk
 <type         NORMAL 400>
 <frequency    75>
 <region       { TEMPLE 0 ABBEY 0 LIBRARY 0 } >
@@ -4063,7 +4063,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <48>
-# Miller 
+# Miller
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       MILL>
@@ -4119,7 +4119,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <49>
-# Minter 
+# Minter
 <type         NORMAL 400>
 <frequency    100>
 <region       BANK>
@@ -4169,7 +4169,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <50>
-# Farmer 
+# Farmer
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       FARM>
@@ -4246,7 +4246,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <51>
-# Veterinarian 
+# Veterinarian
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       VET>
@@ -4323,7 +4323,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <52>
-# Bard GuildMaster 
+# Bard GuildMaster
 <type         NORMAL 400>
 <frequency    100>
 <region       BARDGUILD>
@@ -4381,7 +4381,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <53>
-# Blacksmith 
+# Blacksmith
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       BLACKSMITH>
@@ -4452,7 +4452,7 @@
 <resource     desire      1  2    METAL>
 <@@@ END @@@>
 <54>
-# Warrior 
+# Warrior
 <type         NORMAL 400>
 <frequency    100>
 <region       { FIGHTER 0 CITY 0 DUELPIT 0 } >
@@ -4511,7 +4511,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <55>
-# Mercenary 
+# Mercenary
 <type         NORMAL 400>
 <frequency    100>
 <region       { MERCENARY 0 FIGHTER 0 CITY 0 DUELPIT 0 } >
@@ -4569,7 +4569,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <56>
-# Fighter 
+# Fighter
 <type         NORMAL 400>
 <frequency    100>
 <region       { CITY 0 DUELPIT 0 FIGHTERSMALL 0 FIGHTERMEDIUM 0 FIGHTERLARGE 0 FIGHTER 0 } >
@@ -4627,7 +4627,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <57>
-# Actor 
+# Actor
 <type         NORMAL 400>
 <frequency    100>
 <region       { THEATER 0 CITY 0 } >
@@ -4677,7 +4677,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <58>
-# Mage GuildMaster  
+# Mage GuildMaster
 <type         NORMAL 400>
 <frequency    100>
 <region       MAGEGUILD>
@@ -4754,7 +4754,7 @@
 <resource     desire      10  2    VOLCANIC ASH>
 <@@@ END @@@>
 <59>
-# Warrior GuildMaster 
+# Warrior GuildMaster
 <type         NORMAL 400>
 <frequency    100>
 <region       FIGHTERGUILD>
@@ -4816,7 +4816,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <60>
-# Thief GuildMaster 
+# Thief GuildMaster
 <type         NORMAL 400>
 <frequency    100>
 <region       THIEVESGUILD >
@@ -4880,7 +4880,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <61>
-# Ranger GuildMaster 
+# Ranger GuildMaster
 <type         NORMAL 400>
 <frequency   100>
 <region       RANGERGUILD>
@@ -4940,7 +4940,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <62>
-# Healer GuildMaster 
+# Healer GuildMaster
 <type         NORMAL 400>
 <frequency    100>
 <region       HEALER>
@@ -5005,7 +5005,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <63>
-# Miner GuildMaster 
+# Miner GuildMaster
 <type         NORMAL 400>
 <frequency    100>
 <region       { MINERSGUILD 0 MINEGUILD 0 } >
@@ -5060,7 +5060,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <64>
-# Merchant GuildMaster 
+# Merchant GuildMaster
 <type         NORMAL 400>
 <frequency    100>
 <region       MERCHANTGUILD>
@@ -5114,7 +5114,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <65>
-# Tinker GuildMaster 
+# Tinker GuildMaster
 <type         NORMAL 400>
 <frequency    100>
 <region       TINKERGUILD>
@@ -5170,7 +5170,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <67>
-# Fishing GuildMaster 
+# Fishing GuildMaster
 <type         NORMAL 400>
 <frequency    100>
 <region       FISHERGUILD>
@@ -5224,7 +5224,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <68>
-# Magincia Council Member 
+# Magincia Council Member
 <type         NORMAL 400>
 <frequency    100>
 <region       CITY_MAGINCIA>
@@ -5277,7 +5277,7 @@
 <resource     desire     10  1    NOTORIETY>
 <@@@ END @@@>
 <69>
-# Magincia Servant 
+# Magincia Servant
 <type         NORMAL 400>
 <frequency    100>
 <region       CITY_MAGINCIA>
@@ -5329,7 +5329,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <70>
-# Ocllo Cashual 
+# Ocllo Cashual
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       MAGEGUILD_OCLLO>
@@ -5407,7 +5407,7 @@
 <resource     desire      10  2    VOLCANIC ASH>
 <@@@ END @@@>
 <71>
-# Ocllo Priest 
+# Ocllo Priest
 <type         NORMAL 400>
 <frequency    100>
 <region       CITY_OCLLO>
@@ -5456,7 +5456,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <72>
-# Ocllo Runner  
+# Ocllo Runner
 <type         NORMAL 400>
 <frequency    100>
 <region       CITY_OCLLO>
@@ -5506,7 +5506,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <73>
-# Prisoner 
+# Prisoner
 <type         NORMAL 400>
 <frequency    100>
 <region       CELL>
@@ -5554,7 +5554,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <74>
-# Paladin 
+# Paladin
 <type         NORMAL 400>
 <frequency    100>
 <region       { PALADIN 0 CITY_TRINSIC 0 } >
@@ -5615,7 +5615,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <75>
-# Ranger  
+# Ranger
 <type         NORMAL 400>
 <frequency    100>
 <region       { RANGER 0 } >
@@ -5742,7 +5742,7 @@
 <resource     desire      10  2    NIGHTSHADE>
 <@@@ END @@@>
 <77>
-#  Beekeeper 
+#  Beekeeper
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       BEEKEEPER>
@@ -5798,7 +5798,7 @@
 <resource     desire      1  1    HONEY>
 <@@@ END @@@>
 <78>
-# Shepherd 
+# Shepherd
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       SHEEP>
@@ -5874,7 +5874,7 @@
 <resource     desire     10  2    SHEEP>
 <@@@ END @@@>
 <79>
-# Fur Trader 
+# Fur Trader
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       { FURRIER 0 FURTRADER 0 TANNER 0 } >
@@ -5962,7 +5962,7 @@
 <resource     desire      1  1    FUR>
 <@@@ END @@@>
 <80>
-# Banker 
+# Banker
 <type         NORMAL 400>
 <frequency    100>
 <region       BANK>
@@ -6077,7 +6077,7 @@
 <resource     desire      10  2    GOLD>
 <@@@ END @@@>
 <82>
-# Veggie Seller 
+# Veggie Seller
 <type         SHOPKEEPER 400>
 <frequency    100>
 <region       VEGGIESTALL>
@@ -6357,7 +6357,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <86>
-#  Brigand 
+#  Brigand
 <type         NORMAL 400>
 <frequency    100>
 <region       { BRIGANDSMALL 0 BRIGANDMEDIUM 0 BRIGANDLARGE 0 BRIGAND 0 } >
@@ -6483,7 +6483,7 @@
 <resource     desire      10  2    NIGHTSHADE>
 <@@@ END @@@>
 <88>
-#  Town Crier 
+#  Town Crier
 <type         NORMAL 400>
 <frequency    100>
 <region       CITY 0>
@@ -9337,7 +9337,7 @@
 <resource       desire       5  1    SELF>
 <@@@ END @@@>
 <565>
-# dire wolf   Difficulty 5 
+# dire wolf   Difficulty 5
 <type           NORMAL TIMBER_WOLF>
 <frequency      120>
 <region         { DARKFOREST 0 DARKERFOREST 0 } >
@@ -10049,7 +10049,7 @@
 <resource       desire      5   1    HUMANS>
 <@@@ END @@@>
 <588>
-# ogre lord         Difficulty 9 
+# ogre lord         Difficulty 9
 <type           NORMAL OGRES>
 <frequency      40>
 <region         { ELDEROGRE 0 } >
@@ -10193,7 +10193,7 @@
 <resource     desire      10  2    VOLCANIC ASH>
 <@@@ END @@@>
 <591>
-# blood elemental Difficulty 10 
+# blood elemental Difficulty 10
 <type           NORMAL WATER_ELEMENTAL>
 <frequency      40>
 <region         { BLOODELEMENTAL 0 } >
@@ -10233,7 +10233,7 @@
 <resource       desire       5  1    DUNGEONS>
 <@@@ END @@@>
 <592>
-# poison elemental Difficulty 11 
+# poison elemental Difficulty 11
 <type           NORMAL AIR_ELEMENTAL>
 <frequency      50>
 <region         { POISONELEMENTAL 0 } >
@@ -11913,7 +11913,7 @@
 <resource     desire     10  1    HIDE>
 <@@@ END @@@>
 <1012>
-# Mage 
+# Mage
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       { MAGIC 0 MAGE 0 } >
@@ -11981,7 +11981,7 @@
 <resource     desire      10  2    NIGHTSHADE>
 <@@@ END @@@>
 <1013>
-# Pirate 
+# Pirate
 <type         NORMAL 401>
 <frequency    100>
 <region       { DOCKS 0 CITY_BUCDEN 0 PIRATESMALL 0 PIRATEMEDIUM 0 PIRATELARGE 0 PIRATE 0 } >
@@ -12037,7 +12037,7 @@
 <resource     desire      3  1    SELF>
 <@@@ END @@@>
 <1014>
-# Provisioner 
+# Provisioner
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       PROVISIONER>
@@ -12409,7 +12409,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1015>
-# Sailor 
+# Sailor
 <type         NORMAL 401>
 <frequency    100>
 <region       { CUSTOMS 0 DOCKS 0 SAILORSMALL 0 SAILORMEDIUM 0 SAILORLARGE 0 SAILOR 0 } >
@@ -12463,7 +12463,7 @@
 <resource     desire      3  1    SELF>
 <@@@ END @@@>
 <1016>
-# Shipwright 
+# Shipwright
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       SHIPWRIGHT>
@@ -12528,7 +12528,7 @@
 <resource     desire     10  1    WOOD>
 <@@@ END @@@>
 <1017>
-# Tailor 
+# Tailor
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       CLOTHIER>
@@ -12676,7 +12676,7 @@
 <resource     desire     10  1    CLOTH>
 <@@@ END @@@>
 <1018>
-# Weaver 
+# Weaver
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       CLOTHIER>
@@ -12763,7 +12763,7 @@
 <resource     desire     10  1    WOOL>
 <@@@ END @@@>
 <1019>
-# Tavernkeeper 
+# Tavernkeeper
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       TAVERN>
@@ -12893,7 +12893,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1020>
-# Thief 
+# Thief
 <type         NORMAL 401>
 <frequency    100>
 <region       { THIEF 0 THIEVES 0 CITY 0 } >
@@ -12959,7 +12959,7 @@
 <resource     desire       1  3    JEWELS>
 <@@@ END @@@>
 <1021>
-# Tinker 
+# Tinker
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       TINKER>
@@ -13128,7 +13128,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1022>
-# WeaponsTrainer 
+# WeaponsTrainer
 <type         NORMAL 401>
 <frequency    100>
 <region       { WEAPONTRAINERSMALL 0 WEAPONTRAINERMEDIUM 0 WEAPONTRAINERLARGE 0 WEAPONTRAINER 0 } >
@@ -13183,7 +13183,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1023>
-# Weaponsmith 
+# Weaponsmith
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       WEAPONRY>
@@ -13241,7 +13241,7 @@
 <resource     desire      1  1    METAL>
 <@@@ END @@@>
 <1024>
-# Carpenter 
+# Carpenter
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       { WOODWORKER 0 CARPENTER 0 } >
@@ -13389,7 +13389,7 @@
 <resource     desire      1  1    WOOD>
 <@@@ END @@@>
 <1025>
-# Sculpter 
+# Sculpter
 <type         NORMAL 401>
 <frequency    100>
 <region       { ARTISAN 0 CITY 0 } >
@@ -13440,7 +13440,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1026>
-# Artist 
+# Artist
 <type         NORMAL 401>
 <frequency    100>
 <region       { ARTISAN 0 PAINTER 0 CITY 0 } >
@@ -13492,7 +13492,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1027>
-# Alchemist 
+# Alchemist
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       { MAGE 0 ALCHEMIST 0 } >
@@ -13586,7 +13586,7 @@
 <resource     desire      10  1    MAGIC>
 <@@@ END @@@>
 <1028>
-# Glassblower 
+# Glassblower
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       GLASSBLOWER>
@@ -13645,7 +13645,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1029>
-# Bard 
+# Bard
 <type         NORMAL 401>
 <frequency    100>
 <region       { TAVERN 0 CITY 0 BARDSMALL 0 BARDMEDIUM 0 BARDLARGE 0 BARD 0 } >
@@ -13702,7 +13702,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1030>
-# Fisherman 
+# Fisherman
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       { DOCKS 0 FISHING 0 FISHERMAN 0 FISHERMANSMALL 0 FISHERMANMEDIUM 0 FISHERMANLARGE 0 FISHER 0 } >
@@ -13847,7 +13847,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1032>
-# Animal Trainer 
+# Animal Trainer
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       { STABLES 0 ANIMALTRAINER 0 } >
@@ -13928,7 +13928,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1033>
-# Rancher 
+# Rancher
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       { FARM 0 CITY 0 } >
@@ -13989,7 +13989,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1034>
-# Cobbler 
+# Cobbler
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       { COBBLER 0 PROVISIONER 0 } >
@@ -14061,7 +14061,7 @@
 <resource     desire     10  1    LEATHER>
 <@@@ END @@@>
 <1035>
-# Beggar  
+# Beggar
 <type         NORMAL 401>
 <frequency    100>
 <region       { CITY 0 BEGGARSMALL 0 BEGGARMEDIUM 0 BEGGARLARGE 0 BEGGAR 0 } >
@@ -14118,7 +14118,7 @@
 <resource     desire       1  3    GOLD>
 <@@@ END @@@>
 <1036>
-# Scribe 
+# Scribe
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       { ABBEY 0 LIBRARY 0 SCRIBESMALL 0 SCRIBEMEDIUM 0 SCRIBELARGE 0 SCRIBE 0 } >
@@ -14233,7 +14233,7 @@
 <resource     desire     10  1    STONE>
 <@@@ END @@@>
 <1038>
-# Mayor 
+# Mayor
 <type         NORMAL 401>
 <frequency    100>
 <region       TOWNHALL>
@@ -14284,7 +14284,7 @@
 <resource     desire     50  1    NOTORIETY>
 <@@@ END @@@>
 <1039>
-# Gambler 
+# Gambler
 <type         NORMAL 401>
 <frequency    100>
 <region       { CASINO 0 } >
@@ -14342,7 +14342,7 @@
 <resource     desire      1  1    GAMBLING>
 <@@@ END @@@>
 <1040>
-#  Brigand 
+#  Brigand
 <type         NORMAL 401>
 <frequency    100>
 <region       { BRIGANDSMALL 0 BRIGANDMEDIUM 0 BRIGANDLARGE 0 BRIGAND 0 } >
@@ -14402,7 +14402,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1041>
-# Architecht 
+# Architecht
 <type         SHOPKEEPER 401>
 <frequency    200>
 <region       { ARCHITECT 0 TOWNHALL 0 WOODWORKER 0 CARPENTER 0 } >
@@ -14494,7 +14494,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1042>
-#  Mapmaker 
+#  Mapmaker
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       { MAPMAKER 0 SHIPWRIGHT 0 } >
@@ -14578,7 +14578,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1043>
-# Gypsy   
+# Gypsy
 <type         NORMAL 401>
 <frequency    100>
 <region       { CITY 0 GYPSYSMALL 0 GYPSYMEDIUM 0 GYPSYLARGE 0 GYPSY 0 } >
@@ -14636,7 +14636,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1044>
-#  Herbalist 
+#  Herbalist
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       { HERBALIST 0 MAGIC 0 MAGE 0 } >
@@ -14705,7 +14705,7 @@
 <resource     desire       1  1    HERBS>
 <@@@ END @@@>
 <1045>
-# Judge 
+# Judge
 <type         NORMAL 401>
 <frequency    100>
 <region       COURT>
@@ -14755,7 +14755,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1046>
-# Cook 
+# Cook
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       TAVERN>
@@ -14873,7 +14873,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1047>
-# Monk 
+# Monk
 <type         NORMAL 401>
 <frequency    100>
 <region       { TEMPLE 0 ABBEY 0 LIBRARY 0 } >
@@ -14923,7 +14923,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1048>
-# Miller 
+# Miller
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       MILL>
@@ -14978,7 +14978,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1049>
-# Minter 
+# Minter
 <type         NORMAL 401>
 <frequency    100>
 <region       BANK>
@@ -15027,7 +15027,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1050>
-# Farmer 
+# Farmer
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       FARM>
@@ -15103,7 +15103,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1051>
-# Veterinarian 
+# Veterinarian
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       VET>
@@ -15179,7 +15179,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1052>
-# Bard GuildMistress 
+# Bard GuildMistress
 <type         NORMAL 401>
 <frequency    100>
 <region       BARDGUILD>
@@ -15236,7 +15236,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1053>
-# Blacksmith 
+# Blacksmith
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       BLACKSMITH>
@@ -15306,7 +15306,7 @@
 <resource     desire      1  2    METAL>
 <@@@ END @@@>
 <1054>
-# Warrior 
+# Warrior
 <type         NORMAL 401>
 <frequency    100>
 <region       { FIGHTER 0 CITY 0 DUELPIT 0 } >
@@ -15364,7 +15364,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1055>
-# Mercenary 
+# Mercenary
 <type         NORMAL 401>
 <frequency    100>
 <region       { MERCENARY 0 FIGHTER 0 CITY 0 DUELPIT 0 } >
@@ -15420,7 +15420,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1056>
-# Fighter 
+# Fighter
 <type         NORMAL 401>
 <frequency    100>
 <region       { CITY 0 DUELPIT 0 FIGHTERSMALL 0 FIGHTERMEDIUM 0 FIGHTERLARGE 0 FIGHTER 0 } >
@@ -15478,7 +15478,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1057>
-# Actor 
+# Actor
 <type         NORMAL 401>
 <frequency    100>
 <region       { THEATER 0 CITY 0 } >
@@ -15527,7 +15527,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1058>
-# Mage GuildMaster  
+# Mage GuildMaster
 <type         NORMAL 401>
 <frequency    100>
 <region       MAGEGUILD>
@@ -15603,7 +15603,7 @@
 <resource     desire      10  2    VOLCANIC ASH>
 <@@@ END @@@>
 <1059>
-# Warrior GuildMaster 
+# Warrior GuildMaster
 <type         NORMAL 401>
 <frequency    100>
 <region       FIGHTERGUILD>
@@ -15664,7 +15664,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1060>
-# Thief GuildMaster 
+# Thief GuildMaster
 <type         NORMAL 401>
 <frequency    100>
 <region       THIEVESGUILD >
@@ -15727,7 +15727,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1061>
-# Ranger GuildMaster 
+# Ranger GuildMaster
 <type         NORMAL 401>
 <frequency    100>
 <region       RANGERGUILD>
@@ -15786,7 +15786,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1062>
-# Healer GuildMaster 
+# Healer GuildMaster
 <type         NORMAL 401>
 <frequency    100>
 <region       HEALER>
@@ -15850,7 +15850,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1063>
-# Miner GuildMaster 
+# Miner GuildMaster
 <type         NORMAL 401>
 <frequency    100>
 <region       { MINERSGUILD 0 MINEGUILD 0 } >
@@ -15904,7 +15904,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1064>
-# Merchant GuildMaster 
+# Merchant GuildMaster
 <type         NORMAL 401>
 <frequency    100>
 <region       MERCHANTGUILD>
@@ -15957,7 +15957,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1065>
-# Tinker GuildMaster 
+# Tinker GuildMaster
 <type         NORMAL 401>
 <frequency    100>
 <region       TINKERGUILD>
@@ -16012,7 +16012,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1067>
-# Fishing GuildMaster 
+# Fishing GuildMaster
 <type         NORMAL 401>
 <frequency    100>
 <region       FISHERGUILD>
@@ -16065,7 +16065,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1068>
-# Magincia Council Member 
+# Magincia Council Member
 <type         NORMAL 401>
 <frequency    100>
 <region       CITY_MAGINCIA>
@@ -16117,7 +16117,7 @@
 <resource     desire     10  1    NOTORIETY>
 <@@@ END @@@>
 <1069>
-# Magincia Servant 
+# Magincia Servant
 <type         NORMAL 401>
 <frequency    100>
 <region       CITY_MAGINCIA>
@@ -16168,7 +16168,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1070>
-# Ocllo Cashual 
+# Ocllo Cashual
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       MAGEGUILD_OCLLO>
@@ -16245,7 +16245,7 @@
 <resource     desire      10  2    VOLCANIC ASH>
 <@@@ END @@@>
 <1071>
-# Ocllo Priestess 
+# Ocllo Priestess
 <type         NORMAL 401>
 <frequency    100>
 <region       CITY_OCLLO>
@@ -16293,7 +16293,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1072>
-# Ocllo Runner  
+# Ocllo Runner
 <type         NORMAL 401>
 <frequency    100>
 <region       CITY_OCLLO>
@@ -16342,7 +16342,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1073>
-# Prisoner 
+# Prisoner
 <type         NORMAL 401>
 <frequency    100>
 <region       CELL>
@@ -16390,7 +16390,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1074>
-# Paladin 
+# Paladin
 <type         NORMAL 401>
 <frequency    100>
 <region       { PALADIN 0 CITY_TRINSIC 0 } >
@@ -16450,7 +16450,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1075>
-# Ranger  
+# Ranger
 <type         NORMAL 401>
 <frequency    100>
 <region       { RANGER 0 } >
@@ -16575,7 +16575,7 @@
 <resource     desire      10  2    NIGHTSHADE>
 <@@@ END @@@>
 <1077>
-#  Beekeeper 
+#  Beekeeper
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       BEEKEEPER>
@@ -16630,7 +16630,7 @@
 <resource     desire      1  1    HONEY>
 <@@@ END @@@>
 <1078>
-# Shepherdess 
+# Shepherdess
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       SHEEP>
@@ -16792,7 +16792,7 @@
 <resource     desire      1  1    FUR>
 <@@@ END @@@>
 <1080>
-# Banker 
+# Banker
 <type         NORMAL 401>
 <frequency    100>
 <region       BANK>
@@ -16905,7 +16905,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1082>
-# Veggie Seller 
+# Veggie Seller
 <type         SHOPKEEPER 401>
 <frequency    100>
 <region       VEGGIESTALL>
@@ -17181,7 +17181,7 @@
 <resource     desire     10  2    GOLD>
 <@@@ END @@@>
 <1086>
-#  Brigand 
+#  Brigand
 <type         NORMAL 401>
 <frequency    100>
 <region       { BRIGANDSMALL 0 BRIGANDMEDIUM 0 BRIGANDLARGE 0 BRIGAND 0 } >
@@ -17305,7 +17305,7 @@
 <resource     desire      10  2    NIGHTSHADE>
 <@@@ END @@@>
 <1088>
-#  Town Crier 
+#  Town Crier
 <type         NORMAL 401>
 <frequency    100>
 <region       CITY 0>
@@ -17389,7 +17389,7 @@
 <objvar string lookAtText "a lesser shard of Faulinei">
 <@@@ END @@@>
 <1407>
-# First Halloween gravestone 
+# First Halloween gravestone
 <type           ITEM 3797>
 <objvar string lookAtText "One: 'Pon this eve the aether flows and dances madly in the air">
 <objvar int overloadedWeight 255>
@@ -17407,127 +17407,127 @@
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1410>
-# First Halloween gravestone line four 
+# First Halloween gravestone line four
 <type           ITEM 3797>
 <objvar string lookAtText "Four: For soon the night shall come and soon shall set the sun">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1411>
-# First Halloween gravestone line five 
+# First Halloween gravestone line five
 <type           ITEM 3797>
 <objvar string lookAtText "Five: And soon shall rise the bones to walk and seek the magic sign...">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1412>
-# Second Halloween gravestone line one 
+# Second Halloween gravestone line one
 <type           ITEM 3799>
 <objvar string lookAtText "One: Soon the world shall split, and lives will lose their luster.">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1413>
-# Second Halloween gravestone line two 
+# Second Halloween gravestone line two
 <type           ITEM 3799>
 <objvar string lookAtText "Two: The cadavers shall rise from their restless aching sleep!">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1414>
-# Second Halloween gravestone line three 
+# Second Halloween gravestone line three
 <type           ITEM 3799>
 <objvar string lookAtText "Three: Soon shall monsters walk with bones broke all asunder,">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1415>
-# Second Halloween gravestone line four 
+# Second Halloween gravestone line four
 <type           ITEM 3799>
 <objvar string lookAtText "Four: For a magic sign doth dwell in caverns dark and deep!">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1416>
-# Third Halloween gravestone line one 
+# Third Halloween gravestone line one
 <type           ITEM 4476>
 <objvar string lookAtText "One: Where bones of land rise broken from the earth">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1417>
-# Third Halloween gravestone line two 
+# Third Halloween gravestone line two
 <type           ITEM 4476>
 <objvar string lookAtText "Two: And where the wind whistles 'til the rock itself speaks,">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1418>
-# Third Halloween gravestone line 3 
+# Third Halloween gravestone line 3
 <type           ITEM 4476>
 <objvar string lookAtText "Three: By the sea, north of sandstone, south of swamp,">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1419>
-# Third Halloween gravestone line 4 
+# Third Halloween gravestone line 4
 <type           ITEM 4476>
 <objvar string lookAtText "Four: A magic sign doth rest 'pon the smallest of peaks.">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1420>
-# Fourth Halloween gravestone line 1 
+# Fourth Halloween gravestone line 1
 <type           ITEM 4471>
 <objvar string lookAtText "One: Some say a message floated in a corked and sunburnt bottle">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1421>
-# Fourth Halloween gravestone line 2 
+# Fourth Halloween gravestone line 2
 <type           ITEM 4471>
 <objvar string lookAtText "Two: And washed ashore where fisherfolk found it with a smile--">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1422>
-# Fourth Halloween gravestone line 3 
+# Fourth Halloween gravestone line 3
 <type           ITEM 4471>
 <objvar string lookAtText "Three: 'Til wounds did grow upon their flesh and disease did rot:">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1423>
-# Fourth Halloween gravestone line 4 
+# Fourth Halloween gravestone line 4
 <type           ITEM 4471>
 <objvar string lookAtText "Four: A magic sign must live lonely lost upon a deserted isle.">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1424>
-# Fifth Halloween gravestone line 1 
+# Fifth Halloween gravestone line 1
 <type           ITEM 4466>
 <objvar string lookAtText "One: Where swords were shattered and brothers fell">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1425>
-# Fifth Halloween gravestone line 2 
+# Fifth Halloween gravestone line 2
 <type           ITEM 4466>
 <objvar string lookAtText "Two: In battles well divided">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1426>
-# Fifth Halloween gravestone line 3 
+# Fifth Halloween gravestone line 3
 <type           ITEM 4466>
 <objvar string lookAtText "Three: Where naught can live save pride and sting">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1427>
-# Fifth Halloween gravestone line 4 
+# Fifth Halloween gravestone line 4
 <type           ITEM 4466>
 <objvar string lookAtText "Four: And dry is air in hiding">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1428>
-# Fifth Halloween gravestone line 5 
+# Fifth Halloween gravestone line 5
 <type           ITEM 4466>
 <objvar string lookAtText "Five: A magic sign is caught in sand and sun">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1429>
-# Fifth Halloween gravestone line 6 
+# Fifth Halloween gravestone line 6
 <type           ITEM 4466>
 <objvar string lookAtText "Six: Where blood lays idle">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1430>
-# Sixth Halloween gravestone line 1 
+# Sixth Halloween gravestone line 1
 <type           ITEM 4461>
 <objvar string lookAtText "One: Seek ye signs of shattered stones! Seek ye gatherings of glimmers!">
 <objvar int overloadedWeight 255>
@@ -17575,79 +17575,79 @@
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1438>
-# Magic Halloween crystal 1 
+# Magic Halloween crystal 1
 <type           ITEM 7955>
 <objvar string lookAtText "One: Upon a day when snow doth fall">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1439>
-# Magic Halloween crystal 2 
+# Magic Halloween crystal 2
 <type           ITEM 7955>
 <objvar string lookAtText "Two: A gathering will form of noblemen">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1440>
-# Magic Halloween crystal 3 
+# Magic Halloween crystal 3
 <type           ITEM 7955>
 <objvar string lookAtText "Three: Among them some who quarrel still">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1441>
-# Magic Halloween crystal 4 
+# Magic Halloween crystal 4
 <type           ITEM 7955>
 <objvar string lookAtText "Four: Between free will and civil men">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1442>
-# Magic Halloween crystal 5 
+# Magic Halloween crystal 5
 <type           ITEM 7847>
 <objvar string lookAtText "Five: Whilst watched by mice and monsters both">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1443>
-# Magic Halloween crystal 6 
+# Magic Halloween crystal 6
 <type           ITEM 7847>
 <objvar string lookAtText "Six: A challenge shall be made">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1444>
-# Magic Halloween crystal 7 
+# Magic Halloween crystal 7
 <type           ITEM 7847>
 <objvar string lookAtText "Seven: That breaketh lances and severs growth">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1445>
-# Magic Halloween crystal 8 
+# Magic Halloween crystal 8
 <type           ITEM 7847>
 <objvar string lookAtText "Eight: And stains fair grass with hate">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1446>
-# Magic Halloween rune 9 
+# Magic Halloween rune 9
 <type           ITEM 3688>
 <objvar string lookAtText "Nine: Someday perhaps shall reconcile">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1447>
-# Magic Halloween rune 10 
+# Magic Halloween rune 10
 <type           ITEM 3676>
 <objvar string lookAtText "Ten: Two men whose hearts were once the same">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1448>
-# Magic Halloween rune 11 
+# Magic Halloween rune 11
 <type           ITEM 3679>
 <objvar string lookAtText "Eleven: 'Til then the world shall tremble dire">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1449>
-# Magic Halloween rune 12 
+# Magic Halloween rune 12
 <type           ITEM 3682>
 <objvar string lookAtText "Twelve: And none shall fix the blame...">
 <objvar int overloadedWeight 255>
 <@@@ END @@@>
 <1470>
-#Master Level Swordsman Advance Moongate 
+#Master Level Swordsman Advance Moongate
 <type           ITEM 3546>
 <hue            250 255 1>
 <objvar string lookAtText "Master Swordsman Moongate">
@@ -17667,7 +17667,7 @@
 <script set>
 <@@@ END @@@>
 <1471>
-#Master Level Fencer Advance Moongate 
+#Master Level Fencer Advance Moongate
 <type           ITEM 3546>
 <hue            270 275 1>
 <objvar string lookAtText "Master Fencer Moongate">
@@ -17687,7 +17687,7 @@
 <script set>
 <@@@ END @@@>
 <1472>
-#Master Level Armsman Advance Moongate 
+#Master Level Armsman Advance Moongate
 <type           ITEM 3546>
 <hue            210 215 1>
 <objvar string lookAtText "Master Armsman Moongate">
@@ -17707,7 +17707,7 @@
 <script set>
 <@@@ END @@@>
 <1473>
-#Master Level Archer Advance Moongate 
+#Master Level Archer Advance Moongate
 <type           ITEM 3546>
 <hue            220 225 1>
 <objvar string lookAtText "Master Archer Moongate">
@@ -17727,7 +17727,7 @@
 <script set>
 <@@@ END @@@>
 <1474>
-#Master Level Mage Advance Moongate 
+#Master Level Mage Advance Moongate
 <type           ITEM 3546>
 <hue            1109 1109 1>
 <objvar string lookAtText "Master Mage Moongate">
@@ -17748,7 +17748,7 @@
 <script set>
 <@@@ END @@@>
 <1475>
-#Master Level Smith Advance Moongate 
+#Master Level Smith Advance Moongate
 <type           ITEM 3546>
 <hue            10 15 1>
 <objvar string lookAtText "Master Smith Moongate">
@@ -17876,7 +17876,7 @@
 <eq           { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
 <@@@ END @@@>
 <1515>
-# Poor Goodie Template 
+# Poor Goodie Template
 <type         ITEM random_crate>
 <script       poi_cleanup>
 <objvar       int GoodieTemplate 2>
@@ -18283,7 +18283,7 @@
 <resource       production  2  0    BLACK_PEARL>
 <@@@ END @@@>
 <1555>
-# exploding shrooms 
+# exploding shrooms
 <type           ITEM 4389>
 <frequency      20>
 <script         mushroom>
@@ -18292,7 +18292,7 @@
 <resource       production  1  1    DANGER>
 <@@@ END @@@>
 <1556>
-# Quest Egg 
+# Quest Egg
 <type        ITEM 6515>
 <frequency   30>
 <region      { CITY 0 FARM 0 } >
@@ -18302,7 +18302,7 @@
 <resource    production 1 0 QUEST_EGG>
 <@@@ END @@@>
 <1557>
-# ORC GROUP 
+# ORC GROUP
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    110>
@@ -18409,7 +18409,7 @@
 <resource     production 16 0 ORCCAMP>
 <@@@ END @@@>
 <1562>
-# Band of 5 Lizardmen 
+# Band of 5 Lizardmen
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    50>
@@ -18471,7 +18471,7 @@
 <objvar     string lookAtText "a chessboard">
 <@@@ END @@@>
 <1570>
-# Evil Mage Tower 
+# Evil Mage Tower
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    50>
@@ -18538,7 +18538,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1571>
-# Good Mage Tower 
+# Good Mage Tower
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    50>
@@ -18695,7 +18695,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1575>
-# Herd of Cows 
+# Herd of Cows
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    50>
@@ -18711,7 +18711,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1576>
-# Herd of Deer 
+# Herd of Deer
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    50>
@@ -18727,7 +18727,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1577>
-# Flock of Sheep 
+# Flock of Sheep
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    50>
@@ -18743,7 +18743,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1578>
-# Pack of wolves 
+# Pack of wolves
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    50>
@@ -18759,7 +18759,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1579>
-# Undead Group 
+# Undead Group
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    50>
@@ -18775,7 +18775,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1580>
-# Herd of Goats 
+# Herd of Goats
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    50>
@@ -18791,7 +18791,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1581>
-# Swarm of Easy Mongbats 
+# Swarm of Easy Mongbats
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    50>
@@ -20148,7 +20148,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1623>
-# SPIDER AND SCORPION GROUP 
+# SPIDER AND SCORPION GROUP
 <type         ITEM 1>
 <frequency      100>
 <createsnpcs  1>
@@ -20165,7 +20165,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1624>
-# CORPSER AND REAPER GROUP 
+# CORPSER AND REAPER GROUP
 <type         ITEM 1>
 <frequency      100>
 <createsnpcs  1>
@@ -20180,7 +20180,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1625>
-# SPIDER AND SCORPION GROUP 
+# SPIDER AND SCORPION GROUP
 <type         ITEM 1>
 <frequency      100>
 <createsnpcs  1>
@@ -20197,7 +20197,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1626>
-# SPIDER SCORPION AND SNAKE GROUP 
+# SPIDER SCORPION AND SNAKE GROUP
 <type         ITEM 1>
 <frequency      100>
 <createsnpcs  1>
@@ -20214,7 +20214,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1627>
-# SKELETONS ORCS AND GAZERS GROUP 
+# SKELETONS ORCS AND GAZERS GROUP
 <type         ITEM 1>
 <frequency      100>
 <createsnpcs  1>
@@ -20231,7 +20231,7 @@
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
 <1628>
-# LIZARDMEN AND RATMEN 
+# LIZARDMEN AND RATMEN
 <type         ITEM 1>
 <createsnpcs  1>
 <script         poi_cleanup>
@@ -20799,21 +20799,21 @@
 <script housedeedweaptrain>
 <@@@ END @@@>
 <1919>
-# DO NOT USE UNTIL FIXED - Large bakery 
+# DO NOT USE UNTIL FIXED - Large bakery
 <type         ITEM house_deed>
 <objvar       int myhousetype 20>
 <objvar       string lookAtText "deed to a large bakery">
 <script       dmill>
 <@@@ END @@@>
 <1920>
-# Large Smithy 
+# Large Smithy
 <type         ITEM house_deed>
 <objvar       int myhousetype 20>
 <objvar       string lookAtText "deed to a large smithy">
 <script       dsmith>
 <@@@ END @@@>
 <1921>
-# DO NO USE UNTIL FIXED - large tailor shop 
+# DO NO USE UNTIL FIXED - large tailor shop
 <type         ITEM house_deed>
 <objvar       int myhousetype 20>
 <objvar       string lookAtText "deed to a large tailor shop">
@@ -20885,7 +20885,7 @@
 <eq           all magic 100 1 300 0 0 1 at 0 0 0>
 <@@@ END @@@>
 <1999>
-# magic artifact crate generator 
+# magic artifact crate generator
 <type         ITEM random_crate>
 <region       { RICH 1 FILTHYRICH 1 } >
 <eq           all magic 100 1 200 0 0 1 selfcontained>
@@ -21195,7 +21195,7 @@
 <eq             lumber 0 0 1 BUYABLE>
 <@@@ END @@@>
 <2011>
-# Shopkeeper Mages (Basic Stock) 
+# Shopkeeper Mages (Basic Stock)
 <type         none 401>
 <eq             spell_book 0 0 1 SELLABLE>
 <eq             scroll_blank 0 0 1 SELLABLE>
@@ -21319,7 +21319,7 @@
 <eq             scroll_summon_water_elemental 0 0 1 BUYABLE>
 <@@@ END @@@>
 <2012>
-# 2nd Circle Mage Stock 
+# 2nd Circle Mage Stock
 <type         none 401>
 <eq             basic_mage 0 0 1 NONE>
 <eq             scroll_agility 0 0 1 SELLABLE>
@@ -21332,7 +21332,7 @@
 <eq             scroll_strength 0 0 1 SELLABLE>
 <@@@ END @@@>
 <2013>
-# 3rd Circle Mage Stock 
+# 3rd Circle Mage Stock
 <type         none 401>
 <eq             second_circle 0 0 1 NONE>
 <eq             scroll_bless 0 0 1 SELLABLE>
@@ -21345,7 +21345,7 @@
 <eq             scroll_wall_of_stone 0 0 1 SELLABLE>
 <@@@ END @@@>
 <2014>
-# 4th Circle Mage Stock 
+# 4th Circle Mage Stock
 <type         none 401>
 <eq             third_circle 0 0 1 NONE>
 <eq             scroll_archcure 0 0 1 SELLABLE>
@@ -21358,7 +21358,7 @@
 <eq             scroll_recall 0 0 1 SELLABLE>
 <@@@ END @@@>
 <2047>
-# Good Mage Tower 
+# Good Mage Tower
 <type         ITEM 1>
 <createsnpcs  1>
 <frequency    100>

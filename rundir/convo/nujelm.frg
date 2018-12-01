@@ -10,8 +10,8 @@
 // conservatory, bard* guild
 // concert
 // tavern
-// mystical spirit*, 
-// silver bow 
+// mystical spirit*,
+// silver bow
 // tailor, clothier
 // gazebo, patio, pergola, arbor, bower
 // inn, restful slumber
@@ -63,7 +63,7 @@
     #KEY "*mansion*" "*manor*" "*palace*" {
       "Wouldst thou be thinking of the great building to the center of town? 'Tis a manor house, home of a wealthly ... er, merchant ... who made his fortune here in Nujel'm.",
       "Travelers from less civilized towns often mistake the large building in the center of town for a palace. But, 'tis merely a manor house, and the man who lords over it made his fortune here in Nujel'm.",
-      "Dost thou ask about the manor in the center of town? Know'st thou, other Britannians seem to think our fair Nujel'm somewhat seedy and unprincipled, but sure if our city be so safe that so rich a man to feels at home within its walls, then our Nujel'm hath been misjudged." 
+      "Dost thou ask about the manor in the center of town? Know'st thou, other Britannians seem to think our fair Nujel'm somewhat seedy and unprincipled, but sure if our city be so safe that so rich a man to feels at home within its walls, then our Nujel'm hath been misjudged."
     }
     #KEY "*jew*r*" "*jew*ry*" {
       "Our jeweler is a fine artisan, truly breathtaking work. Thou'lt find the shop in at the northeast corner of town, just north of the casino.",
@@ -103,7 +103,7 @@
     #KEY "*tailor*" "*clothier*" {
       "Excellent artisan, our tailor - absolutely fantastic clothes. The shop is just across the street from The Silver Bow, on the eastern edge of town.",
       "Needst thou a tailor? Thou canst not find one better than ours ... Thou'lt find the shop along the eastern edge of town, next door to the Mystical Spirits tavern.",
-      "Seekst thou our tailor's shop? Thou hast no doubt heard of the exquisite couture of Nujel'm. I tell thee, the clothing is even more superb than 'tis noised abroad. Head to the east of town, next to the gazebo."  
+      "Seekst thou our tailor's shop? Thou hast no doubt heard of the exquisite couture of Nujel'm. I tell thee, the clothing is even more superb than 'tis noised abroad. Head to the east of town, next to the gazebo."
     }
     #KEY "*gazebo*" "*patio*" "*pergola*" "*arbor*" "*bower*" {
       "Ohh, yes ... my mother always called it a pergola, but to Nujel'mites 'tis a gazebo.  Whatever thou'lt call it, it lies in the southeast quarter near the bank and the inn.",
@@ -121,14 +121,14 @@
       "The bank building is rather small, but 'tis just north of the human chessboard, which is very hard to miss. Shouldst thou lose thy way, ask anyone where the human chessboard lies."
     }
     #KEY "*merchant* guild*" "*slave auction*" "*slave market*" {
-      "Seek'st thou the merchant's guild? 'Tis called so, but between us, 'tis little more than a slave market. I'd avoid it if I wert thee, 'tis located in the far southern tip of the island, south of the human chessboard.",  
-      "So, 'tis the merchant's guild thou'lt be seeking? Art interested in trade in human flesh, then? For that's what thou'lt find there, my $friend/lady$. 'Tis at the southern tip of town, next the jail.",  
-      "Art thou looking for the merchant's guild? I'm not certain 'tis the place for a respectable $man/lady$, for 'tis nothing but a slave auction. 'Tis at the far southern tip of the island, next to the jail."  
+      "Seek'st thou the merchant's guild? 'Tis called so, but between us, 'tis little more than a slave market. I'd avoid it if I wert thee, 'tis located in the far southern tip of the island, south of the human chessboard.",
+      "So, 'tis the merchant's guild thou'lt be seeking? Art interested in trade in human flesh, then? For that's what thou'lt find there, my $friend/lady$. 'Tis at the southern tip of town, next the jail.",
+      "Art thou looking for the merchant's guild? I'm not certain 'tis the place for a respectable $man/lady$, for 'tis nothing but a slave auction. 'Tis at the far southern tip of the island, next to the jail."
     }
     #KEY "*jail*" {
      "If thou seek'st  the jail, I pray it is not that thou knowest any of its inmates. For 'tis too often I've seen an incautious traveler end locked up there at the far southern tip of the isle.",
      "'Tis in the 'undesirable' quarter at the far southern tip of the isle. There thou'lt find the human chessboard, the slave market and the jail. There's some in a sorry state at that end o' the isle indeed.",
-     "Thou'lt find the jail near the merchant's guild, south of the human chessboard. I'd be wary if I wert thee - 'tis one thing to be on this side of the bars down there, but 'tis a nightmare on the other."  
+     "Thou'lt find the jail near the merchant's guild, south of the human chessboard. I'd be wary if I wert thee - 'tis one thing to be on this side of the bars down there, but 'tis a nightmare on the other."
     }
     #KEY "*chess*" {
       "Ah, belike thou hast heard of our infamous human chessboard? 'Tis something to see, indeed. Thou'lt find it at the far southern end of town, just past the inn.",
@@ -432,12 +432,12 @@
     #KEY "*customs*" "*custom*house*" {
       "The customs house? Aye, let me see ... how best to describe? Well, 'tis just inside the city walls on the northwest, to the east of the fountain.",
       "Thou'lt find the customs house overlooking the northeast bay. 'Tis inside the city walls, next door to the concert hall.",
-      "The customs house lies inside the city walls, between the fountain and the concert house." 
+      "The customs house lies inside the city walls, between the fountain and the concert house."
     }
     #KEY "*mansion*" "*manor*" "*palace*" {
       "Wouldst thou be thinking of the great building to the center of town? 'Tis a manor house, home of a wealthly ... er, merchant ... who made his fortune here in Nujel'm.",
       "Travelers from less civilized towns often mistake the large building in the center of town for a palace. But, 'tis merely a manor house, and the man who lords over it made his fortune here in Nujel'm.",
-      "Dost thou ask about the manor in the center of town? Know'st thou, other Britannians seem to think our fair Nujel'm somewhat seedy and unprincipled, but sure if our city be so safe that so rich a man to feels at home within its walls, then our Nujel'm hath been misjudged." 
+      "Dost thou ask about the manor in the center of town? Know'st thou, other Britannians seem to think our fair Nujel'm somewhat seedy and unprincipled, but sure if our city be so safe that so rich a man to feels at home within its walls, then our Nujel'm hath been misjudged."
     }
     #KEY "*jew*r*" "*jew*ry*" {
       "Our jeweler is a fine artisan, truly breathtaking work. Thou'lt find the shop in at the northeast corner of town, just north of the casino.",
@@ -477,7 +477,7 @@
     #KEY "*tailor*" "*clothier*" {
       "Excellent artisan, our tailor - absolutely fantastic clothes. The shop is just across the street from The Silver Bow, on the eastern edge of town.",
       "Needst thou a tailor? Thou canst not find one better than ours ... Thou'lt find the shop along the eastern edge of town, next door to the Mystical Spirits tavern.",
-      "Seekst thou our tailor's shop? Thou hast no doubt heard of the exquisite couture of Nujel'm. I tell thee, the clothing is even more superb than 'tis noised abroad. Head to the east of town, next to the gazebo."  
+      "Seekst thou our tailor's shop? Thou hast no doubt heard of the exquisite couture of Nujel'm. I tell thee, the clothing is even more superb than 'tis noised abroad. Head to the east of town, next to the gazebo."
     }
     #KEY "*gazebo*" "*patio*" "*pergola*" "*arbor*" "*bower*" {
       "Ohh, yes ... my mother always called it a pergola, but to Nujel'mites 'tis a gazebo.  Whatever thou'lt call it, it lies in the southeast quarter near the bank and the inn.",
@@ -495,14 +495,14 @@
       "The bank building is rather small, but 'tis just north of the human chessboard, which is very hard to miss. Shouldst thou lose thy way, ask anyone where the human chessboard lies."
     }
     #KEY "*merchant* guild*" "*slave auction*" "*slave market*" {
-      "Seek'st thou the merchant's guild? 'Tis called so, but between us, 'tis little more than a slave market. I'd avoid it if I wert thee, 'tis located in the far southern tip of the island, south of the human chessboard.",  
-      "So, 'tis the merchant's guild thou'lt be seeking? Art interested in trade in human flesh, then? For that's what thou'lt find there, my $friend/lady$. 'Tis at the southern tip of town, next the jail.",  
-      "Art thou looking for the merchant's guild? I'm not certain 'tis the place for a respectable $man/lady$, for 'tis nothing but a slave auction. 'Tis at the far southern tip of the island, next to the jail."  
+      "Seek'st thou the merchant's guild? 'Tis called so, but between us, 'tis little more than a slave market. I'd avoid it if I wert thee, 'tis located in the far southern tip of the island, south of the human chessboard.",
+      "So, 'tis the merchant's guild thou'lt be seeking? Art interested in trade in human flesh, then? For that's what thou'lt find there, my $friend/lady$. 'Tis at the southern tip of town, next the jail.",
+      "Art thou looking for the merchant's guild? I'm not certain 'tis the place for a respectable $man/lady$, for 'tis nothing but a slave auction. 'Tis at the far southern tip of the island, next to the jail."
     }
     #KEY "*jail*" {
      "If thou seek'st  the jail, I pray it is not that thou knowest any of its inmates. For 'tis too often I've seen an incautious traveler end locked up there at the far southern tip of the isle.",
      "'Tis in the 'undesirable' quarter at the far southern tip of the isle. There thou'lt find the human chessboard, the slave market and the jail. There's some in a sorry state at that end o' the isle indeed.",
-     "Thou'lt find the jail near the merchant's guild, south of the human chessboard. I'd be wary if I wert thee - 'tis one thing to be on this side of the bars down there, but 'tis a nightmare on the other."  
+     "Thou'lt find the jail near the merchant's guild, south of the human chessboard. I'd be wary if I wert thee - 'tis one thing to be on this side of the bars down there, but 'tis a nightmare on the other."
     }
     #KEY "*chess*" {
       "Ah, belike thou hast heard of our infamous human chessboard? 'Tis something to see, indeed. Thou'lt find it at the far southern end of town, just past the inn.",
@@ -813,8 +813,8 @@ with a bit of rest they wouldn't find inside the town walls.",
     #KEY "*mansion*" "*manor*" "*palace*" {
       "That great building in center of town? Belongs to a wealthy merchant, 'tis said. Bound to be more than that living in there say I.",
       "If thou'rt asking about the huge building in the center of town, 'tis rumored that wild feasting goes on
-there 'til the wee hours a'night with food, drink and dancin' such as thou hain't never seen.", 
-      "Art interested in the town manor in the center of town? I keep my nose out of such matters, I do." 
+there 'til the wee hours a'night with food, drink and dancin' such as thou hain't never seen.",
+      "Art interested in the town manor in the center of town? I keep my nose out of such matters, I do."
     }
     #KEY "*jew*r*" "*jew*ry*" {
       "The jeweler's a decent craftsman, I'm told. Gem of a location for the shop, over there in the northeast quarter.",
@@ -858,7 +858,7 @@ myself.",
     #KEY "*tailor*" "*clothier*" {
       "Our tailor makes some fancy clothes, I tell thee. Shop's just across the street from The Silver Bow.",
       "Art lookin' for a tailor? There's one next door to Mystical Spirits.",
-      "On the eastern edge of town, $milord/milady$, there thou'lt find the tailor."  
+      "On the eastern edge of town, $milord/milady$, there thou'lt find the tailor."
     }
     #KEY "*gazebo*" "*patio*" "*pergola*" "*arbor*" "*bower*" {
       "What would thou be needin' again?.",
@@ -876,20 +876,20 @@ myself.",
       "Bank building's kinda small, but 'tis next door to the inn. Can't miss it."
     }
     #KEY "*merchant* guild*" "*slave auction*" "*slave market*" {
-      "There's a building south a' town that some here in Nujel'm insists on callin' it a merchant's guild. 'But in truth, 'tis a slave market.",  
-      "Dost truly seek the ... er, merchant's guild ... $milord/milady$? Well, 'tis none of my affair. 'Tis a building on the edge of town, next door to the jail.",  
-      "Pardon me saying so, $milord/milady$, but 'tis not the place for a respectable traveler. 'Tis nothing but a slave auction."  
+      "There's a building south a' town that some here in Nujel'm insists on callin' it a merchant's guild. 'But in truth, 'tis a slave market.",
+      "Dost truly seek the ... er, merchant's guild ... $milord/milady$? Well, 'tis none of my affair. 'Tis a building on the edge of town, next door to the jail.",
+      "Pardon me saying so, $milord/milady$, but 'tis not the place for a respectable traveler. 'Tis nothing but a slave auction."
     }
     #KEY "*jail*" {
      "I pray thou'rt not seekin' a friend in the jail here. I've known too many lose their money and end up there.
 'Tis a sad thing, indeed. Thou'lt find the jail at the southern tip o' the island. ",
      "Aye, they put all the 'undesirables' as some calls 'em in the south where they can keep an eye on 'em. Sorry lot, some of the inmates.",
-     "Aye the jail - 'tis but a few paces from the human chessboard, but those are some hard paces, I tell thee." 
+     "Aye the jail - 'tis but a few paces from the human chessboard, but those are some hard paces, I tell thee."
     }
     #KEY "*chess*" {
       "Hast thou heard o' that human chessboard? Don't know what I think of't, myself. If thou'rt curious, 'tis to
 the south of town in the middle of a square.",
-      "There's a human chessboard, down south by the jail. Methinks they force the prisoners to play, but I can't 
+      "There's a human chessboard, down south by the jail. Methinks they force the prisoners to play, but I can't
 says for sure.",
       "Never understood chess much, myself, but I tell thee, 'tis a bit more interestin' when the pieces are humans.
 I guess maybe they may not think so though."

@@ -4,7 +4,7 @@
 // job, what*do*do, blank, map, plot*course, chart*course, sextant,
 //
 //
-// 
+//
 // - jls
 
 

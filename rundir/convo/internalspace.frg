@@ -37,7 +37,7 @@
                 #Notoriety Anonymous {
                     "Wherefore dost thou press me so closely?",
                     "Thou art nearer to me than I like.",
-	      "Stand thou back.", 
+	      "Stand thou back.",
       "Please back away a bit, $milord/milady$.",
      	      "I would ask thee to stand not so near to me."
 }
@@ -103,7 +103,7 @@
                 #Notoriety Anonymous {
                     "Wherefore dost thou press me so closely?",
                     "Thou art nearer to me than I like.",
-	      "Stand thou back.", 
+	      "Stand thou back.",
       "Please back away a bit, $milord/milady$.",
      	      "I would ask thee to stand not so near to me."
 }
@@ -171,7 +171,7 @@
                     "Don't stand so close.",
 	      "Could thou back off a bit?",
                     "Thou'rt nearer to me than I like.",
-	      "Stand back.", 
+	      "Stand back.",
       "Please back away a bit.",
      	      "I'd ask thee to stand away some."
 }

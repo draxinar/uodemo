@@ -1,8 +1,8 @@
-//Britannia Minter Fragment				    
+//Britannia Minter Fragment
 //Notes:  This is used for general information pertaining to all Britannian minters
 //Current Keyword List:
 //   job
-//   
+//
 //Additional Keywords:
 //Revision Date:  9/3/96
 //Author:  Andrew Morris

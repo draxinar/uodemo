@@ -338,7 +338,7 @@
                     "Wha'?",
                     "Thou ought to spend time grubbin' in the dirt, gettin' to know the poor.",
                     "Erm, I guess I canna help ye. I think. Not sure."
-                   
+
                 }
             }
             #Attitude Neutral {

@@ -7,7 +7,7 @@
 // reaper, rat men, rat-men, serpent, skeleton, slime, troll, wisp, zombie, spirituality
 //
 //
-// 
+//
 // - cwm
 
 
@@ -112,7 +112,7 @@
 }
 #KEY "*monster*", "*elemental*", "*corpser*", "*daemon*", "*dragon*", "*ettin*", "*gargoyle*",
  "*gazer*", "*ghost*", "*giant*", "*harpy*", "*headless*", "*liche*", "*lizard-men*", "*lizard men*",
- "*mong bat*", "*ogre*", "*orc*", "*reaper*", "*rat-men*", "*rat men*", 
+ "*mong bat*", "*ogre*", "*orc*", "*reaper*", "*rat-men*", "*rat men*",
 "*serpent*", "*skeleton*", "*slime*", "*troll*", "*wisp*", "*zombie*"{
 #Attitude Wicked {
 	"I occasionally meet such creatures in the course of my wandering, but I try to avoid them so far as I am able. I prithee, do likewise.",

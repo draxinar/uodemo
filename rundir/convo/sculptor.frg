@@ -1,10 +1,10 @@
 //Sculptor function
 //
 // Keywords:
-// job, sculpt, carv*, statue 
+// job, sculpt, carv*, statue
 //
 //
-// 
+//
 // - cwm
 
 

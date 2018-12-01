@@ -1,8 +1,8 @@
-//Britannia Cook/Baker Fragment				    
+//Britannia Cook/Baker Fragment
 //Notes:  This is used for general information pertaining to all Britannian Cooks and Bakers
 //	Eventually, cooks and bakers will be put into separate frags.
 //Current Keyword List: job, profession, occupation, craft, cooking, baking, bread, pastry, cake,meals, meal
-//	flour, meat, vegetables, what do you cook?, sweets, oven, ingredients	
+//	flour, meat, vegetables, what do you cook?, sweets, oven, ingredients
 //Additional Keywords:
 //Revision Date:  3/14/96
 //Author:  Andrew Morris
@@ -56,7 +56,7 @@
 		#Key "*meat*", "*beef*",  "*ham*",  "*pork*", "*bacon*", "*fish*", "*chicken*", "*roast*"   {
 			"Much to choose from, $milord/milady$. Perhaps thou wouldst be satisfied with a bit of ham?  Or maybe beef?  Or even fish?",
 			"I have some fresh beef,  pork, ham, and many other meats for sale $milord/milady$.",
-			"I have many meats for sale.  Bacon, chicken, beef... just about anything that thou couldst want." 
+			"I have many meats for sale.  Bacon, chicken, beef... just about anything that thou couldst want."
 		}
 		#Key "*vegetables*" {
 			"Fresh vegetables, every day.",
@@ -73,7 +73,7 @@
 			"I use only the finest of ingredients in my food, $milord/miilady$. I must choose my sources with care.",
 			"Ingredients are the essence of the culinary arts, $milord/milady$. Well, ingredients and years of experience."
 		}
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"What, dost thou find need to increase thy skills with the culinary arts? I'm not sure that thou dost have the nose for cooking.",
 "Thou dost need some skill to cook a dinner that a $man/woman$ can live through. I might be able to teach thee a trick or two, but I can't promise anything.",
@@ -92,7 +92,7 @@
 		}
 
 	}
-	
+
 	#Sophistication Medium {
 		#Key "*job*", "*profession*", "*occupation*", "*craft*",  "*what*do*do*"  {
 			"I am a cook and baker, $milord/milady$.",
@@ -136,7 +136,7 @@
 		#Key "*meat*", "*beef*",  "*ham*",  "*pork*", "*bacon*", "*fish*", "*chicken*", "*roast*"   {
 			"Much to choose from, $milord/milady$. Perhaps thou wouldst be satisfied with a bit of ham?  Or maybe beef?  Or even fish?",
 			"I have some fresh beef,  pork, ham, and many other meats for sale $milord/milady$.",
-			"I have many meats for sale.  Bacon, chicken, beef... just about anything that thou couldst want." 
+			"I have many meats for sale.  Bacon, chicken, beef... just about anything that thou couldst want."
 		}
 		#Key "*vegetables*" {
 			"Fresh vegetables, every day.",
@@ -153,7 +153,7 @@
 			"I use only the finest of ingredients in my food, $milord/miilady$. I must choose my sources with care.",
 			"Ingredients are the essence of the culinary arts, $milord/milady$. Well, ingredients and years of experience."
 		}
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"What, dost thou find need to increase thy skills with the culinary arts? I'm not sure that thou dost have the nose for cooking.",
 "Thou dost need some skill to cook a dinner that a $man/woman$ can live through. I might be able to teach thee a trick or two, but I can't promise anything.",
@@ -171,7 +171,7 @@
 			}
 		}
 	}
-	
+
 	#Sophistication Low {
 		#Key "*job*", "*profession*", "*occupation*", "*craft*", "*what*do*do*"  {
 			"I'm a cook an' a baker, $milord/milady$.",
@@ -214,7 +214,7 @@
 		#Key "*meat*", "*beef*",  "*ham*",  "*pork*", "*bacon*", "*fish*", "*chicken*", "*roast*"  {
 			"A lot to choose from, $milord/milady$. Would thou be satisfied with a bit o' ham? Or maybe beef?  Or even fish?",
 			"I got some fresh beef, pork, ham, and tons of other meats for sale $milord/milady$.",
-			"I got many meats for sale.  Bacon, chicken, beef... just about anything that thou could want." 
+			"I got many meats for sale.  Bacon, chicken, beef... just about anything that thou could want."
 		}
 		#Key "*vegetables*" {
 			"Fresh vegetables, every day.",
@@ -231,7 +231,7 @@
 			"I use the finest ingredients in my food, $milord/miilady$. I must choose my sources with care.",
 			"Ingredients are the secret of cookin', $milord/milady$. Well, ingredients and skill."
 		}
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"What, thou wants to cook better? I ain't sure that thou got the nose for it.",
 "Thou needs some skill to cook a dinner that a $man/woman$ can live through. I might teach thee a trick or two, but I ain't promisin' nothin'.",

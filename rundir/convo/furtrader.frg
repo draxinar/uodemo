@@ -4,13 +4,13 @@
 // job, fur, skin, fleece, wool, food, hungry, bread, pie, cake, muffin, cheese, bird, ribs, mutton, chicken, carrots, corn, lettuce, peas, potatoes, stew, soup
 //
 //
-// 
+//
 // - mmt
 
 
 #Fragment Britannia, Job, Britannia_fur_trader {
 #Sophistication High {
-#KEY "*job*" "*what*do*do*" "*work*" "*profession*" "*occupation*" { 
+#KEY "*job*" "*what*do*do*" "*work*" "*profession*" "*occupation*" {
 #Attitude Wicked {
 "I sell furs and fleece.",
 "Thou dost want furs, I'll sell 'em to thee."
@@ -71,7 +71,7 @@
 		}
 }
 #Sophistication Medium {
-#KEY "*job*" "*what*do*do*" "*work*" "*profession*" "*occupation*" { 
+#KEY "*job*" "*what*do*do*" "*work*" "*profession*" "*occupation*" {
 #Attitude Wicked {
 "I sell furs and fleece.",
 "Thou want furs, I'll sell 'em to thee."
@@ -99,7 +99,7 @@
 "I can tell by the look in thine eye that thou hast spent too long sleeping on twigs and rocks. I can sell thee warm days and soft nights."
 		}
 		}
-#KEY "*skill*" "*critter*" "*animal*" "*camp*" "*creature*"  {    
+#KEY "*skill*" "*critter*" "*animal*" "*camp*" "*creature*"  {
 	#Attitude Wicked {
 	"I can teach thee some things about animals. Could help thee when thou art out in the wild.",
 "Thou shouldst know something about the creatures that thou art likely to spend time with when thou art outdoors. Could be of use to thee.",
@@ -132,7 +132,7 @@
 }
 }
 #Sophistication Low {
-#KEY "*job*" "*what*do*do*" "*work*" "*profession*" "*occupation*" { 
+#KEY "*job*" "*what*do*do*" "*work*" "*profession*" "*occupation*" {
 #Attitude Wicked {
 "I sell furs and fleece.",
 "Want furs? I'll sell 'em to thee."
@@ -160,7 +160,7 @@
 "I can tell by the look in thine eye that thou spent too long sleepin' on twigs and rocks. I can sell thee warm days an' soft nights."
 		}
 		}
-#KEY "*skill*" "*critter*" "*animal*" "*camp*" "*creature*"  {    
+#KEY "*skill*" "*critter*" "*animal*" "*camp*" "*creature*"  {
 	#Attitude Wicked {
 	"I'll teach thee 'bout animals. Could help when thou'rt in the wild.",
 "Thou should know 'bout the wild creatures. Could be o' use to thee.",

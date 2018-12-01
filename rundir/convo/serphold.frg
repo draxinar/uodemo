@@ -717,7 +717,7 @@
       "I do not know where shrines come from. They are good things, though. All folk know that."
 }
     }
-  #Sophistication Low { 
+  #Sophistication Low {
     #Key "*butcher*" {
       "T' butcher is o'er on the mainland, east from the bridge.",
       "The meat shop is just across from the stables on the mainland ... sometimes the meat's real cheap, too.",

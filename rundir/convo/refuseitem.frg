@@ -1,9 +1,9 @@
 // internal refuse item
 // written: April 30
-// 
+//
 //always prefaced with ("thou art giving me [item]?")
 
-#Fragment Global, Default, Britannia_RefuseItem { 
+#Fragment Global, Default, Britannia_RefuseItem {
 
     #Sophistication High {
         #Key "@InternalRefuseItem" {
@@ -33,7 +33,7 @@
                 #Notoriety Anonymous {
                     "Tis very generous of thee, but I don't need it.",
                     "I can't take it. Sorry.",
-	      "Thank thee, but I don't want it." 
+	      "Thank thee, but I don't want it."
 }
                 #Notoriety Famous {
                      "Thou art most kind $good sir/good lady$, but it isn't anything that I need.",
@@ -88,7 +88,7 @@
                 #Notoriety Anonymous {
                     "Tis very generous of thee, but I don't need it.",
                     "I can't take it. Sorry.",
-	      "Thank thee, but I don't want it." 
+	      "Thank thee, but I don't want it."
 }
                 #Notoriety Famous {
                      "Thou art most kind $good sir/good lady$, but it isn't anything that I need.",
@@ -143,7 +143,7 @@
                 #Notoriety Anonymous {
                     "Tis very generous of thee, but I don't need it.",
                     "I can't take it. Sorry.",
-	      "Thank thee, but I don't want it." 
+	      "Thank thee, but I don't want it."
 }
                 #Notoriety Famous {
                      "Thou art most kind $good sir/good lady$, but it isn't anything that I need.",

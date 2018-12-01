@@ -1,7 +1,7 @@
-//Britannia Farmer Fragment				    
+//Britannia Farmer Fragment
 //Notes:  This is used for general information pertaining to all Britannian Farmers
-//Current Keyword List: job, profession, occupation, crops, vermin, rodents, hoe, tools, plow, 
-//	plowshare, plowshares	
+//Current Keyword List: job, profession, occupation, crops, vermin, rodents, hoe, tools, plow,
+//	plowshare, plowshares
 //Additional Keywords:
 //Revision Date:  3/14/96
 //Author:  Andrew Morris
@@ -24,7 +24,7 @@
 		#Key "*vermin*", "*rodents*" {
 			"Prithee, $milord/milady$, ask not of my nemesis.",
 			"I wouldst rather not discuss my trials with thee, good $sir/lady$.",
-			"I cannot but decry the creatures that have ravaged my crops. Please, gentle $sir/lady$, speak not of the vermin."  
+			"I cannot but decry the creatures that have ravaged my crops. Please, gentle $sir/lady$, speak not of the vermin."
 		}
 
 		#Key "*hoe*", "*tools*", "*plow*", "*plowshare*", "*plowshares*" {
@@ -48,7 +48,7 @@
 		#Key "*vermin*", "*rodents*" {
 			"Curse them! I have not the patience for insect or rat!",
 			"'Tis a veritable plague, I tell thee! Rats and insects ravage my tomatoes and potatoes, while rabbits devour my cabbage and carrots. What will I have for sale, save grain for the baker?",
-		  	"I cannot but decry the creatures that have ravaged my crops. Please, gentle $sir/lady$, speak not of the vermin lest thou suffer my outcries."  
+		  	"I cannot but decry the creatures that have ravaged my crops. Please, gentle $sir/lady$, speak not of the vermin lest thou suffer my outcries."
 		}
 
 		#Key "*hoe*", "*tools*", "*plow*", "*plowshare*", "*plowshares*" {
@@ -72,7 +72,7 @@
 		#Key "*vermin*", "*rodents*" {
 			"Curse 'em!",
 			"A pox on rats, rabbits, and insects!",
-		  	"Vile spawns of evil they are!"  
+		  	"Vile spawns of evil they are!"
 		}
 
 		#Key "*hoe*", "*tools*", "*plow*", "*plowshare*", "*plowshares*" {

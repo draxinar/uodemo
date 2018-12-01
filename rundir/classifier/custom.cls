@@ -5,7 +5,7 @@ itemeffect "bag of hoarding sender" =
 	40
 	40
 	{ }
-	{ "baghoarding1" } 
+	{ "baghoarding1" }
 	} ;
 
 itemeffect "bag of hoarding receiver" =
@@ -15,6 +15,6 @@ itemeffect "bag of hoarding receiver" =
 	40
 	40
 	{ }
-	{ "baghoarding2" } 
+	{ "baghoarding2" }
 	} ;
 

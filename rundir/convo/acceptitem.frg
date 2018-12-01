@@ -1,9 +1,9 @@
 // internal accept item
 // written: April 30
-// 
+//
 //always prefaced with ("thou art giving me [item]?")
 
-#Fragment Global, Default, Britannia_AcceptItem { 
+#Fragment Global, Default, Britannia_AcceptItem {
 
     #Sophistication High {
         #Key "@InternalAcceptItem" {
@@ -33,7 +33,7 @@
                 #Notoriety Anonymous {
                     "Tis very generous of thee.",
                     "I shall accept with pleasure.",
-	      "Thank thee!" 
+	      "Thank thee!"
 }
                 #Notoriety Famous {
                      "Thou art most kind $good sir/good lady$!",
@@ -88,7 +88,7 @@
                 #Notoriety Anonymous {
                     "Tis generous of thee.",
                     "I shall accept with pleasure!",
-	      "Thank thee!" 
+	      "Thank thee!"
 }
                 #Notoriety Famous {
                      "Thou art a kind $man/lady$!",
@@ -143,7 +143,7 @@
                 #Notoriety Anonymous {
                     "Tis very generous of thee.",
                     "I shall accept with pleasure.",
-	      "Thank thee!" 
+	      "Thank thee!"
 }
                 #Notoriety Famous {
                      "Thou art kind!",

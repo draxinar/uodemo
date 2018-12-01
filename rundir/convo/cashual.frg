@@ -4,7 +4,7 @@
 // job, cashual, mage, magic, spell, book, reagents, scroll, potion
 //
 //
-// 
+//
 // - cwm
 
 
@@ -39,7 +39,7 @@
 	"The Cashual is one who can exert his will over the elements of nature."
 }
 }
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"What, dost thou find need to increase thy skills with the arcane arts? I'm not sure that thou art able.",
 "Thou dost need some skill to perform the art of the Cashual. I might be able to teach thee a thing or two, but I can't promise anything.",
@@ -133,7 +133,7 @@
 	"The Cashual is one who can exert his will over the elements of nature."
 }
 }
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"What, dost thou find need to increase thy skills with the arcane arts? I'm not sure that thou art able.",
 "Thou dost need some skill to perform the art of the Cashual. I might be able to teach thee a thing or two, but I can't promise anything.",
@@ -227,7 +227,7 @@
 	"The Cashual is one who can exert his will over the elements of nature."
 }
 }
-#KEY "*skill*" {    
+#KEY "*skill*" {
 	#Attitude Wicked {
 	"What, dost thou need to boost thy skill? I'm not sure that thou art able.",
 "Thou dost need some training to perform the art of the Cashual. I could probably teach thee, but I can't promise that thou art able.",

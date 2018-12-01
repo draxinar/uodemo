@@ -279,7 +279,7 @@
        }
     }
     #Sophistication Low {
-    	
+
         #Key "*" {
             #Attitude Wicked {
                 #Notoriety Infamous {
@@ -333,7 +333,7 @@
                     "Wha'?",
                     "Thou ought to spend time grubbin' in the dirt, gettin' to know the poor.",
                     "Erm, I guess I cain't help thee. I think. Not sure."
-                   
+
                 }
             }
             #Attitude Neutral {

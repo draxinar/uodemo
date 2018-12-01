@@ -1,10 +1,10 @@
 // Realtor function
 //
 // Keywords:
-// 
 //
 //
-// 
+//
+//
 // - dab
 
 

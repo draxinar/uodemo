@@ -52,7 +52,7 @@
 // Temple
 // Town Square
 // House of Parliament
-// 
+//
 // - Kristen Koster
 // 12/4/96
 
@@ -372,8 +372,8 @@ shop.",
       "If thou dost wish to study magic, thou shouldst cross the sea to the north to Moonglow."
     }
     #Key "*Nujel'm*" "*Nujelm*" "*politic*" "*allies*" {
-      "For the right price, political allies can be found and maintained. The inhabitants of the exotic city of Nujel'm art particularly friendly towards us Magincians.", 
-      "The exotic city of Nujel'm's inhabitants art particularly friendly towards us Magincians. For they also know that for the right price, political allies can be found and maintained.", 
+      "For the right price, political allies can be found and maintained. The inhabitants of the exotic city of Nujel'm art particularly friendly towards us Magincians.",
+      "The exotic city of Nujel'm's inhabitants art particularly friendly towards us Magincians. For they also know that for the right price, political allies can be found and maintained.",
       "Magincia hath found good political allies in the people of Nujel'm. 'Tis a shame the price remains so steep after all these years."
    }
    #Key "*Britain*", "*capital*" {
@@ -392,7 +392,7 @@ shop.",
         #Notoriety Anonymous {
           "Britain is the crowded, overbuilt city where the monarch of Britannia, Lord British doth reside.",
           "Lord British, the monarch of Britannia, doth reside in the crowded overbuilt capital city of Britain.",
-          "The monarch of Britannia, Lord British, doth reside in Britain, 
+          "The monarch of Britannia, Lord British, doth reside in Britain,
            the crowded overbuilt capital."
         }
         #Notoriety Famous, Known {
@@ -467,7 +467,7 @@ self."
           "Our Parliament doth exist to review those decisions put forth by Lord British.",
           "Lord British's guidance hath been well received by our Parliament.",
           "Parliament hath never failed to pass approval on one of Lord British's policies.",
-          "Parliament doth consist of a nine member council. The retiring council member hath the responsibility of appointing their replacement.", 
+          "Parliament doth consist of a nine member council. The retiring council member hath the responsibility of appointing their replacement.",
           "The best way to earn an appointment to Parliament is through lavish demonstrations of thy social and economic status.",
           "'Tis a great relief that Parliament exists to review Lord British's policies."
       }
@@ -896,8 +896,8 @@ honest."
       "If thou dost wish to study magic, thou shouldst cross the sea to the north to Moonglow."
     }
     #Key "*Nujel'm*" "*Nujelm*" "*politic*" "*allies*" {
-      "For the right price, political allies can be found. The inhabitants Nujel'm art friendly towards us Magincians.", 
-      "The people of Nujel'm art particularly friendly towards us Magincians. For they also know that for the right price, political allies can be had.", 
+      "For the right price, political allies can be found. The inhabitants Nujel'm art friendly towards us Magincians.",
+      "The people of Nujel'm art particularly friendly towards us Magincians. For they also know that for the right price, political allies can be had.",
       "Magincia hath found good political allies in the people of Nujel'm. 'Tis a shame the price remains so steep."
    }
    #Key "*Britain*", "*capital*" {
@@ -990,7 +990,7 @@ self."
           "Our Parliament doth exist to review those decisions put forth by Lord British.",
           "Lord British's guidance hath been well recieved by our Parliament.",
           "Parliament hath never failed to pass approval on one of Lord British's policies.",
-          "Parliament doth consist of a nine member council. The retiring council member hath the responsibility of appointing their replacement.", 
+          "Parliament doth consist of a nine member council. The retiring council member hath the responsibility of appointing their replacement.",
           "The best way earn an appointment to Parliament is through displaying thy high social and economic status.",
           "'Tis a great relief that Parliament exists to review Lord British's policies."
       }
@@ -1098,14 +1098,14 @@ self."
         "A vast diamond mine was planted beneath the soil of our island and that once the chosen had made their way there and settled down, the earth moved and the precious gemstones were made for us.",
         "Some may call it pride, but we feel we're entitled, after all the people of Magincia are descendants of those who forged the world, and one day we will inherit the world."
     }
-   
+
     #KEY "*artwork*", "*craft*", "*artist*", "*architecture*" {
         "A variety of art forms hath appeared in Magincia. They disappear quickly once people remember how much work creating art can be. Every few years, a particular style of medium comes back into popularity, and the cycle begins again.",
         "Our longest lasting and most beautiful art can be found in our buildings. Elaborate works of rock, intricately-carved sandstone, and finely-inlaid precious gems and metal cover our streets. 'Tis a good thing it doth not require much up keep.",
         "Artists are rare in Magincia. We import most of our artwork. 'Tis too much work and effort to create it ourselves."
     }
   }
-  #Sophistication Low { 
+  #Sophistication Low {
     #KEY "*trinsic*" {
       "Trinsic? Naw, Trin's fine, he just looks that way.",
       "I don't know where Trinsic is.",
@@ -1347,8 +1347,8 @@ get that?",
       "If thou wants to study magic, thou should cross the sea to the north to Moonglow."
     }
     #Key "*Nujel'm*" "*Nujelm*" "*politic*" "*allies*" {
-      "The people of Nujel'm are friendly towards us Magincians.", 
-      "The Nujel'mers are friendly towards us Magincians.", 
+      "The people of Nujel'm are friendly towards us Magincians.",
+      "The Nujel'mers are friendly towards us Magincians.",
       "We fouind some allies in the people of Nujel'm. 'Tis a shame the price remains so steep."
    }
    #Key "*Britain*", "*capital*" {
@@ -1363,7 +1363,7 @@ get that?",
           "Lord British ain't likely to put up with thy kind in his capital city of Britain.",
           "I heard that Britannia's capital is a wonderful town to which to make a pilgrammage, being where Lord
 British resides. Thou would likely be more welcome there.",
-          "Britain is home to Lord British, himself. 'Tis the capital of Britannia and home to foul outlaws like 
+          "Britain is home to Lord British, himself. 'Tis the capital of Britannia and home to foul outlaws like
 thyself."
         }
         #Notoriety Anonymous {
@@ -1401,16 +1401,16 @@ there also.",
     #Key "*Lord British*", "*ruler*", "* king*" {
       #Attitude Neutral {
         "Parliament always finds Lord British to be fair and just.",
-        "Parliament asks that Lord British use a strong but gently, guiding 
+        "Parliament asks that Lord British use a strong but gently, guiding
          hand. Thus far, he hath shown just that.",
-        "Lord British governs with an even hand and a thoughtful eye. 
+        "Lord British governs with an even hand and a thoughtful eye.
            Parliament wouldst not tolerate him if 'twere otherwise."
       }
       #Attitude Wicked, Belligerent {
         #Notoriety Infamous, Outlaw {
           "Love him like my own brother, they say.  Pity I gotta be so mean to my own flesh and blood!",
           "Yes, Lord British hss the gift for leadership... but I wish he'd give it back.",
-          "Wert thou not so masterful, $Milord/Milady$, I'd compare 
+          "Wert thou not so masterful, $Milord/Milady$, I'd compare
            THEE to our great ruler... but I wouldn't want to confuse a fine $man/soul$ such as thee with Britannia'a royalty."
         }
         #Notoriety Anonymous {
@@ -1420,7 +1420,7 @@ there also.",
 Britsh with thee."
         }
         #Notoriety Famous, Known {
-          "Lord British governs as any smart ruler would -- from 
+          "Lord British governs as any smart ruler would -- from
            a distance, safe in his castle.",
           "I don't think thou would agree with my opinion.  Let's remain civil!",
           "My mother taught me never to say evil words about another person. So I ain't."
@@ -1449,7 +1449,7 @@ Britsh with thee."
          "Our Parliament exists to review Lord British's decisions.",
           "Lord British's guidance has been well recieved by our Parliament.",
           "Parliament has always approved Lord British's policies.",
-          "Parliament consists of a nine-member council. Each member appoints his or her replacement.", 
+          "Parliament consists of a nine-member council. Each member appoints his or her replacement.",
           "The best way to get into Parliament is to be rich."
       }
       #Attitude Wicked, Belligerent {
@@ -1527,11 +1527,11 @@ prosperity, they do."
         "A big buncha diamonds was put beneath the soil of this island and they was made for us.",
         "One day we'll inherit the world."
     }
-   
+
     #KEY "*artwork*", "*craft*", "*artist*", "*architecture*" {
         "Sometimes different kinds of art spring up here, but art takes too much energy to make, so it don't
 last.",
-        "Most of the art that's been made in Magincia is rock-art. Thou can see it still in some of the houses, I 
+        "Most of the art that's been made in Magincia is rock-art. Thou can see it still in some of the houses, I
 reckon.",
         "We bring most of our artwork from other cities. 'Tis too much work and effort to make it ourselves."
     }

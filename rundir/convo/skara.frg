@@ -2,7 +2,7 @@
 //
 // Keywords:
 // skara brae
-// Inn, 
+// Inn,
 // Rangers Guild (2)
 // Provisioner, supplies
 // Healer
@@ -10,7 +10,7 @@
 // Bowyer
 // Butcher, meat
 // Magic
-// Food, Vegetable, Fruit, Farmers 
+// Food, Vegetable, Fruit, Farmers
 // Tavern
 // Armor Shop
 // Weapons Shop

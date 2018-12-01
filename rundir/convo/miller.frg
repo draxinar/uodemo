@@ -1,8 +1,8 @@
-//Britannia Miller Fragment				    
+//Britannia Miller Fragment
 //Notes:  This is used for general information pertaining to all Britannian millers
 //Current Keyword List:
 //   job
-//   
+//
 //Additional Keywords:
 //Revision Date:  2/13/97 - dab
 //Author:  Andrew Morris
@@ -38,7 +38,7 @@
 			"Wheat or oat, I grind and sell both.",
 			"'Tis actually the seed from wheat and oat, $milord/milady$. I can sell thee some, if thou wouldst like.",
 			"A finer grain makes for a lighter bread, while larger grains
-				make a very filling bread." 
+				make a very filling bread."
 		}
         }
 
@@ -70,7 +70,7 @@
 			"Wheat or oat, I grind and sell both.",
 			"'Tis actually the seed from wheat and oat, $milord/milady$. ",
 			"A finer grain makes for a lighter bread, while larger grains
-				make a very filling bread." 
+				make a very filling bread."
 		}
         }
 
@@ -101,7 +101,7 @@
 		#Key "*grain*" {
 			"Wheat or oat, I grind both.",
 			"'Tis actually the seed from wheat and oat.",
-			"Breads need grain. Don't they? Hmmm." 
+			"Breads need grain. Don't they? Hmmm."
 		}
         }
 }

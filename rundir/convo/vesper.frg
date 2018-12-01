@@ -1161,7 +1161,7 @@
     #Key "*cemetery*", "*grave*", "*crypt*", "*bury*dead*", "*mortu*" {
 	"Uhh... the cemetery's on the west side of the river.",
 	"Look over on the west side of the river for the graveyard."
-} 
+}
     #Key "*britain*" "*capital*" {
       "Britain's a big town.",
       "Britain? They say that's where Lord British holds his court, but I never understood. I thought it too big to hold.",

@@ -1,12 +1,12 @@
-//Britannia Vet Fragment				    
+//Britannia Vet Fragment
 //Notes:  This is used for general information pertaining to all Britannian Healers
 //Current Keyword List:
 //   job
-//   heal, cure, poison, resurrect, resurrection, healing, toxin, venom, raise dead, 
-//   	raise the dead	
+//   heal, cure, poison, resurrect, resurrection, healing, toxin, venom, raise dead,
+//   	raise the dead
 //   help
 //   buy, potions, healing scrolls, potion
-//   
+//
 //Additional Keywords:
 //Revision Date:  7/17/96
 //Author:  Andrew Morris
@@ -42,13 +42,13 @@
                         "Be it natural or magical, I have remedies for both types of poison."
                 }
                 #Key "*resurrect*", "*resurrection*", "*raise*dead*" {
-                        "Indeed, the power to restore life is not to be treated lightly. Unfortunately, the spirits of the creatures of nature -- those who do not have the power of speech -- travel from this realm more 
+                        "Indeed, the power to restore life is not to be treated lightly. Unfortunately, the spirits of the creatures of nature -- those who do not have the power of speech -- travel from this realm more
 quickly than they do for thyself or me. Alas, I cannot raise dead animals.",
                         "I am saddened to say that resurrection is not a power that can be performed on animals.",
 			"'Tis quite disappointing, I am afraid, but the spirit of animals who have passed on cannot be returned to their bodies."
                 }
                 #Key "*buy*" {
-                        "Unless thou'rt in my profession, I have little that thou would be likely to need, $milord/milady$. Perhaps an animal handler would likely have 
+                        "Unless thou'rt in my profession, I have little that thou would be likely to need, $milord/milady$. Perhaps an animal handler would likely have
 provisions and equipment for thee to purchase.",
                         "I merely sell my services, $milord/milady$, and a few srcolls of healing.",
 		        "Perhaps thou'rt asking about the services I offer."

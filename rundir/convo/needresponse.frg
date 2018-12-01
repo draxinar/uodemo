@@ -1,9 +1,9 @@
 // internal need response
 // written: April 30
-// 
+//
 //
 
-#Fragment Global, Default, Britannia_Needresponse { 
+#Fragment Global, Default, Britannia_Needresponse {
 
     #Sophistication High {
         #Key "@InternalNeedResponse" {
@@ -33,7 +33,7 @@
                 #Notoriety Anonymous {
                     "If thou art given any [GetNeed], bring it here. I could use some.",
                     "If thou dost have [GetNeed], I'd be willing to take it from thee.",
-	      "Just a little [GetNeed] is all I need!" 
+	      "Just a little [GetNeed] is all I need!"
 }
                 #Notoriety Famous {
                      "If thou couldst find it in thy heart to get ME some[GetNeed], twould be most wonderful!",
@@ -88,7 +88,7 @@
                 #Notoriety Anonymous {
                     "If thou art given any [GetNeed], bring it here. I could use some.",
                     "If thou have any [GetNeed], I'd be willing to take some.",
-	      "Just a little [GetNeed] is all I need!" 
+	      "Just a little [GetNeed] is all I need!"
 }
                 #Notoriety Famous {
                      "If thou couldst get ME some[GetNeed], twould be most wonderful!",
@@ -143,7 +143,7 @@
                 #Notoriety Anonymous {
                     "If thou art givien any [GetNeed], bring it here. I could use some.",
                     "If thou dost have [GetNeed], I'd be willing to take some from thee.",
-	      "I need just a little [GetNeed]!" 
+	      "I need just a little [GetNeed]!"
 }
                 #Notoriety Famous {
                      "If thou couldst get ME some[GetNeed], twould be great!",

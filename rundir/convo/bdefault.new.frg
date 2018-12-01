@@ -26,8 +26,8 @@
                 #Notoriety Famous {
                     "Ah, the high and mighty deign to speak with me. I feel honored that they soil their feet with the ground upon which I walk.",
                     "For one of the greats of this land, thou makest remarkably little sense.",
-                    "Noble $lord/lady$ of whatever it is thou art, know this: my life is a miserable cesspool, and right now the honor of thy 
-			asking me a question makes me merely the noblest toad there. It also 
+                    "Noble $lord/lady$ of whatever it is thou art, know this: my life is a miserable cesspool, and right now the honor of thy
+			asking me a question makes me merely the noblest toad there. It also
 			maketh of thee the noblest leech."
                 }
 	    }
@@ -281,7 +281,7 @@
        }
     }
     #Sophistication Low {
-    	
+
         #Key "*" {
             #Attitude Wicked {
                 #Notoriety Infamous {
@@ -335,7 +335,7 @@
                     "Wha'?",
                     "Thou ought to spend time grubbing in the dirt, getting to know the poor.",
                     "Erm, I guess I canna help ye. I think. Not sure."
-                   
+
                 }
             }
             #Attitude Neutral {

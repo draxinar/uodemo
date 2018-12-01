@@ -2,9 +2,9 @@
 //
 // Keywords:
 // noble, nobility, wealthy, blue blood, blue-blood, job
-// 
 //
-//  Detail for 3 attitude and 3 notoriety levels included here. 
+//
+//  Detail for 3 attitude and 3 notoriety levels included here.
 // - Dab
 
 
@@ -28,7 +28,7 @@
           "Thou wouldst know not what it's like to be as wealthy and important as me. 'Tis a strain. But I hold up well."
        }
     }
-    
+
     #Key "*how are you*", "*how art thee*", "*how art thou*", "What's up*", "*are you well*", "*art thou well*"{
         "Quite well, wouldst thou like to view mine new purchases? My clothes were just tailored this morning. And thy own?",
         "A most glorious accomplishment for mine house. Mine newest frock hath been made by the finest tailors around. The silk was imported. Hast thou been able to purchase any silk lately?",
@@ -88,7 +88,7 @@
           "Thou wouldst know not what it's like to be as wealthy and important as me. 'Tis a strain. But I hold up well. Shopping helps."
        }
     }
-    
+
     #Key "*how are you*", "*how art thee*", "*how art thou*", "What's up*", "*are you well*", "*art thou well*"{
         "Quite well, wouldst thou like to view mine new purchases? My clothes were just tailored this morning. And thy own?",
         "A most glorious accomplishment for mine house. Mine newest frock hath been made by the finest tailors around. The silk was imported. Hast thou been able to purchase any silk lately?",
@@ -149,7 +149,7 @@
 well."
        }
     }
-    
+
     #Key "*how are you*", "*how art thee*", "*how art thou*", "What's up*", "*are you well*", "*art thou well*"{
         "I'm doing good, wouldst thou like to view mine new purchases? My clothes were just tailored this morning.
 And thy own?",

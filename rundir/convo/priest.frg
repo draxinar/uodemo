@@ -4,7 +4,7 @@
 // job, priest, god, ocllo, huansuytin, arpana
 //
 //
-// 
+//
 // - cwm
 
 

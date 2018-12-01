@@ -1,18 +1,18 @@
 // Needs function
 //
 // Keywords:
-// need, want, require, lacking, needing, how... fare, 
+// need, want, require, lacking, needing, how... fare,
 // How are you..., Are you well..., How art thou..., Art thou well...
 //
-//  Detail for 3 attitude and 3 notoriety levels included here. 
+//  Detail for 3 attitude and 3 notoriety levels included here.
 // - Dab
 
 
 #Fragment Britannia, General, Britannia_Needs {
 
-#Sophistication High {	
+#Sophistication High {
 
-	
+
 	#KEY "*you need*", "*you want*", "*you require*",  "*thou need*", "*thou want*", "*thou require*", "*you lacking*", "*you needing*", "*What's wrong*", "*What is wrong*"  {
 	#Attitude Wicked {
 	#Notoriety Infamous {
@@ -59,7 +59,7 @@
 		"Get thee away![Leave]"
 		}
 
-	
+
 #Notoriety Anonymous {
 		"I am doing well, just now.  But if thou dost happen upon some [GetNeed], I could use more.",
 		"My [GetNeed] supply is getting low.",
@@ -80,7 +80,7 @@
 		"I'm fine.  Do not bother thyself with my petty life, $milord/milady$"
 		}
 		}
-	
+
 #Attitude Goodhearted {
 #Notoriety Infamous {
 		"Nothing, thank thee.",
@@ -123,7 +123,7 @@
 		"I need [GetNeed].",
 		"Not well!  There is a shortage of [GetNeed]."
 		}
-	
+
 	#Notoriety Anonymous {
 		"I am not well, unfortunately!  I am out of [GetNeed].",
 		"I am not well at all!",
@@ -131,7 +131,7 @@
 		"I could use [GetNeed].",
 		"Not well at all!  [GetNeed] is in short supply."
 		}
-	
+
 	#Notoriety Famous {
 		"I am not well at all, I fear!  My [GetNeed] is gone.",
 "I am not well, $milord/milady$!",
@@ -140,7 +140,7 @@
 		"Not well at all!  [GetNeed] is in very short supply.  With thy help, this problem might be remedied."
 		}
 		}
-	
+
 	#Attitude Neutral {
 	#Notoriety Infamous {
 		"I am well enough, thank thee.",
@@ -152,7 +152,7 @@
 		"I could use some more [GetNeed], but I'm not sorely wanting for anything.",
 		"I'm well."
 		}
-		
+
 	#Notoriety Anonymous {
 		"I am well, fortunately.",
 		"Doing just fine.",
@@ -160,7 +160,7 @@
 		"I could use some more [GetNeed].  'Tis not a crucial thing, however.",
 		"Good.  Good.  Doing good."
 		}
-	
+
 	#Notoriety Famous {
 		"I am well.  Nothing plagues me at the moment.",
 "I am well enough, $milord/milady$!",
@@ -186,7 +186,7 @@
 "I am doing just fine.",
 "Couldn't be better!",
 "Just dandy!",
-		"Very good.  Doing good."			
+		"Very good.  Doing good."
 		}
 
 	#Notoriety Famous {
@@ -201,7 +201,7 @@
 				}
 					}
 #Sophistication Medium {
-	
+
 	#KEY "*you need*", "*you want*", "*you require*",  "*thou need*", "*thou want*", "*thou require*", "*you lacking*", "*you needing*", "*What's wrong*", "*What is wrong*"  {
 	#Attitude Wicked {
 	#Notoriety Infamous {
@@ -248,7 +248,7 @@
 		"Get thee away![Leave]"
 		}
 
-	
+
 #Notoriety Anonymous {
 		"I am doing well, just now.  But if thou dost happen upon some [GetNeed], I could use more.",
 		"My [GetNeed] supply is getting low.",
@@ -269,7 +269,7 @@
 		"I'm fine.  Do not bother thyself with my petty life, $milord/milady$"
 		}
 		}
-	
+
 #Attitude Goodhearted {
 #Notoriety Infamous {
 		"Nothing, thank thee.",
@@ -312,7 +312,7 @@
 		"I need [GetNeed].",
 		"Not well!  There is a shortage of [GetNeed]."
 		}
-	
+
 	#Notoriety Anonymous {
 		"I am not well, unfortunately!  I am out of [GetNeed].",
 		"I am not well at all!",
@@ -320,7 +320,7 @@
 		"I could use [GetNeed].",
 		"Not well at all!  [GetNeed] is in short supply."
 		}
-	
+
 	#Notoriety Famous {
 		"I am not well at all, I fear!  My [GetNeed] is gone.",
 "I am not well, $milord/milady$!",
@@ -329,7 +329,7 @@
 		"Not well at all!  [GetNeed] is in very short supply.  With thy help, this problem might be remedied."
 		}
 		}
-	
+
 	#Attitude Neutral {
 	#Notoriety Infamous {
 		"I am well enough, thank thee.",
@@ -341,7 +341,7 @@
 		"I could use some more [GetNeed], but I'm not sorely wanting for anything.",
 		"I'm well."
 		}
-		
+
 	#Notoriety Anonymous {
 		"I am well, fortunately.",
 		"Doing just fine.",
@@ -349,7 +349,7 @@
 		"I could use some more [GetNeed].  'Tis not a crucial thing, however.",
 		"Good.  Good.  Doing good."
 		}
-	
+
 	#Notoriety Famous {
 		"I am well.  Nothing plagues me at the moment.",
 "I am well enough, $milord/milady$!",
@@ -375,7 +375,7 @@
 "I am doing just fine.",
 "Couldn't be better!",
 "Just dandy!",
-		"Very good.  Doing good."			
+		"Very good.  Doing good."
 		}
 
 	#Notoriety Famous {
@@ -390,7 +390,7 @@
 				}
 					}
 #Sophistication Low {
-	
+
 		#KEY "*you need*", "*you want*", "*you require*",  "*thou need*", "*thou want*", "*thou require*", "*you lacking*", "*you needing*", "*What's wrong*", "*What is wrong*"  {
 	#Attitude Wicked {
 	#Notoriety Infamous {
@@ -437,7 +437,7 @@
 		"Get away![Leave]"
 		}
 
-	
+
 #Notoriety Anonymous {
 		"I'm doing good, now.  But if thou find some [GetNeed], I could use it.",
 		"My [GetNeed] is gettin' low.",
@@ -458,7 +458,7 @@
 		"I'm fine.  Don't bother with my petty life, $milord/milady$"
 		}
 		}
-	
+
 #Attitude Goodhearted {
 #Notoriety Infamous {
 		"Nothin', thank thee.",
@@ -501,7 +501,7 @@
 		"I want [GetNeed].",
 		"Not good!  We're short o' [GetNeed]."
 		}
-	
+
 	#Notoriety Anonymous {
 		"I ain't good, blast it!  I'm out o' [GetNeed].",
 		"I ain't good at all!",
@@ -509,7 +509,7 @@
 		"I could use [GetNeed].",
 		"Not good at all!  [GetNeed] is in short supply."
 		}
-	
+
 	#Notoriety Famous {
 		"I ain't well at all, I fear!  My [GetNeed] is gone.",
 "I ain't doin' very good, $milord/milady$!",
@@ -519,7 +519,7 @@
 be fixed."
 		}
 		}
-	
+
 	#Attitude Neutral {
 	#Notoriety Infamous {
 		"I'm fine, thank thee.",
@@ -531,7 +531,7 @@ be fixed."
 		"I could use some more [GetNeed], but I'm not sorely needin' nothin'.",
 		"I'm good."
 		}
-		
+
 	#Notoriety Anonymous {
 		"I'm doin' fine.",
 		"Doing just fine.",
@@ -539,7 +539,7 @@ be fixed."
 		"I could use some more [GetNeed].  'Tis not a big thing, though.",
 		"Good.  Good.  Doin' good."
 		}
-	
+
 	#Notoriety Famous {
 		"I'm well.  Nothing plagues me at the moment.",
 "I'm well enough, $milord/milady$!",
@@ -565,7 +565,7 @@ be fixed."
 "I'm doing just fine.",
 "Couldn't be better!",
 "Just dandy!",
-		"Very good.  Doing good."			
+		"Very good.  Doing good."
 		}
 
 	#Notoriety Famous {

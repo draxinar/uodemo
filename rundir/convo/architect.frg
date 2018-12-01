@@ -3,8 +3,8 @@
 // Keywords:
 // job, what*do*do, architect
 //
-// houses homes buildings materials 
-// 
+// houses homes buildings materials
+//
 // - cwm
 
 
@@ -62,7 +62,7 @@
         "Ah, my friend, I find architecture a most rewarding trade. It pleases me to walk about this place and see my hand in the buildings around me."
 }
 }
-#KEY "*house*", "*building*", "*home*" { 
+#KEY "*house*", "*building*", "*home*" {
 #Attitude Wicked {
 	"I can build thee houses of several different sizes.  They won't be cheap, though.",
 	"If thou dost have the money, I can probably build it.  From a cottage in the woods to a small mansion.",
@@ -132,7 +132,7 @@
         "Ah, my friend, I find architecture a most rewarding trade. It pleases me to walk about this place and see my hand in the buildings around me."
 }
 }
-#KEY "*house*", "*building*", "*home*" { 
+#KEY "*house*", "*building*", "*home*" {
 #Attitude Wicked {
 	"I can build thee houses of several different sizes.  They won't be cheap, though.",
 	"If thou dost have the money, I can probably build it.  From a cottage in the woods to a small mansion.",
@@ -201,7 +201,7 @@
                "$Milord/Milady$, architecture's a good trade! I'd practice no other but this."
 }
 }
-#KEY "*house*", "*building*", "*home*" { 
+#KEY "*house*", "*building*", "*home*" {
 #Attitude Wicked {
 	"I can build houses of a few different sizes.  It'll cost, though.",
 	"With the right money, I can build what thou need.",

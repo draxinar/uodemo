@@ -1,8 +1,8 @@
-//Britannia Butcher Fragment				    
+//Britannia Butcher Fragment
 //Notes:  This is used for general information pertaining to all Britannian butchers
 //Current Keyword List:
 //   job
-//   
+//
 //Additional Keywords:
 //Revision Date:  9/3/96
 //Author:  Andrew Morris
@@ -53,7 +53,7 @@
         }
 
         #Sophistication Medium {
-                #Key "*job*", "*what*do*do*", "*butcher*", "*profession*", "*occupation*" {   
+                #Key "*job*", "*what*do*do*", "*butcher*", "*profession*", "*occupation*" {
                         "I am a butcher, $milord/milady$.",
 			"Why, I cut fresh meat, $milord/milady$.",
                         "I see to it that people like thee have fresh meat."
@@ -97,7 +97,7 @@
         }
 
         #Sophistication Low {
-                #Key "*job*", "*what*do*do*", "*butcher*", "*profession*", "*occupation*" {   
+                #Key "*job*", "*what*do*do*", "*butcher*", "*profession*", "*occupation*" {
                         "I'm a butcher.",
 			"I cut fresh meat, $milord/milady$.",
                         "It's my job to cut up fresh meat."

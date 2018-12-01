@@ -3,7 +3,7 @@
 // Keywords:
 // (internal greeting)
 //
-//  Detail for 3 attitude and 3 notoriety levels included here. 
+//  Detail for 3 attitude and 3 notoriety levels included here.
 // - Dab
 
 
@@ -75,7 +75,7 @@
 			"What?",
 			"What dost thou desire of my lowly self?"
 			}
-	#Attitude Neutral {	
+	#Attitude Neutral {
 			"Greetings.  What might I do for thee, $milord/milady$?",
 			"Good morrow $milord/milady$!  How might I help thee this day?",
 			"Yes?  Didst thou need something?",
@@ -160,7 +160,7 @@
 			"What?",
 			"What dost thou desire of my lowly self?"
 			}
-	#Attitude Neutral {	
+	#Attitude Neutral {
 			"Greetings.  What might I do for thee, $milord/milady$?",
 			"Good morrow $milord/milady$!  How might I help thee this day?",
 			"Yes?  Didst thou need something?",
@@ -245,7 +245,7 @@
 			"What?",
 			"What's thou want of my low self?"
 			}
-	#Attitude Neutral {	
+	#Attitude Neutral {
 			"Greetings.  What can I do for thee, $milord/milady$?",
 			"Good morrow $milord/milady$!  How can I help thee today?",
 			"Yes?  Did thou need somethin'?",

@@ -4,7 +4,7 @@
 // job, mine, ore, dig
 //
 //
-// 
+//
 // - cwm
 
 
@@ -42,7 +42,7 @@
 #KEY "*dig*" "*ore*" {
 #Attitude Wicked {
 	"Ore can be gotten from just about any mountain in Britannia. Find the side of a mountain, or the inside
-of some of the caves, and use a pickaxe on it and see what thou dost get." 
+of some of the caves, and use a pickaxe on it and see what thou dost get."
 		}
 #Attitude Neutral {
 	"If thou dost use a pickaxe on a mountainside, thou might find a small amount of ore."
@@ -83,7 +83,7 @@ of some of the caves, and use a pickaxe on it and see what thou dost get."
 }
 #KEY "*dig*" "*ore*" {
 #Attitude Wicked {
-	"Find a mountain and use a pickaxe on it! That'll get thee ore, dolt!" 
+	"Find a mountain and use a pickaxe on it! That'll get thee ore, dolt!"
 		}
 #Attitude Neutral {
 	"The sides of mountains have some ore traces in 'em. Use thy pickaxe and see what thou gets."
@@ -124,7 +124,7 @@ of some of the caves, and use a pickaxe on it and see what thou dost get."
 }
 #KEY "*dig*" "*ore*" {
 #Attitude Wicked {
-	"Find a mountain and use a pickaxe on it. How hard can digging be?" 
+	"Find a mountain and use a pickaxe on it. How hard can digging be?"
 		}
 #Attitude Neutral {
 	"Ore can be got from most caves and mountains."

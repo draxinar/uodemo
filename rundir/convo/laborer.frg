@@ -34,7 +34,7 @@ else."
                 "I enjoy my work, even if 'tis only that of a common laborer.",
                 "I believe that even we laborers have much to offer, and my life is happy enough that my belief has not been questioned.",
                 "I am but a laborer, yet my life is content. I rejoice in the sunshine and the song of birds, I marvel at the sky full of stars, and I welcome those whom I love into my home. Canst thou say the same?"
-            }    
+            }
         }
     }
     #Sophistication Medium {

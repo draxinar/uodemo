@@ -64,7 +64,7 @@
             					}
         }
 }
-        
+
     #Sophistication Medium {
         #Key "*buy*", "*supplies*" {
             #Notoriety Infamous, Outlaw {
@@ -92,13 +92,13 @@
                 }
             }
         }
-       
+
 #Key "*sell*", "*thou*purchase*", "*you*purchase*", "*you*buy*", "*I*sale*" {
 #Notoriety Infamous, Outlaw {
                 "I am not a fence, so sell me not thy stolen goods.",
                 "Thou'rt untrustworthy--anything thou sellest must be bad.",
                 "Thou wishest to sell aught? I might buy, though I suspect thou'rt a cheat."
-            }            
+            }
 #Notoriety Anonymous, Known, Famous {
                 "I may be interested in what thou have-let me see it. Otherwise thou art welcome to buy my goods.",
                 "I could be interested in purchasing what thou has to add to my stock. Hand it to me and I shall decide its worth.",
@@ -143,7 +143,7 @@
 break me head to get...",
                 "Thou wants to sell somethin'? 'Tis probably stolen.",
                 "Thou'rt a cheat, but I might buy from thee anyway."
-            }            
+            }
 #Notoriety Anonymous, Known, Famous {
 	"What's thou got to sell? Give it here. Or buy somethin'. Or go 'way.",
                 "If I sell it, I buys it too. Let me see it. Oh, and if thou'rt wantin' to buy somethin', jus' say so.",
@@ -158,4 +158,4 @@ break me head to get...",
 }
 
 
-            
+

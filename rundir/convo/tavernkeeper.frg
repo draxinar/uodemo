@@ -6,14 +6,14 @@
 //
 // Keyword list (completed):
 // ale, beer
-// barmaid, wench, waitress   
+// barmaid, wench, waitress
 // food, breakfast, lunch, dinner
 //
 // To add:
 // brewing knowledge
 // bar
 // macros for barmaid name substitution
-// 
+//
 // Last revised March 11th
 //
 // - Raph
@@ -23,14 +23,14 @@
     #Sophistication High {
 #Key "*job*",  "*what*do*",    {
 	"I run this tavern.",
-	"I run this place.", 
-	"I'm the tavernkeeper here.", 
+	"I run this place.",
+	"I'm the tavernkeeper here.",
 			}
 
 #Key "*tavern*"  {
 	"I keep this tavern clean and in business.",
-	"I am a tavernkeeper, yes.", 
-	"I work hard to keep my customers happy.", 
+	"I am a tavernkeeper, yes.",
+	"I work hard to keep my customers happy.",
 			}
 
         #Key "*ale*", "*beer*" {
@@ -62,18 +62,18 @@
                 #Notoriety Known, Famous {
                     "'Twould be an honor to serve thee from my casks, if thou dost
 			deign to drink the brew of one as ill-fortuned as I.",
-                    "I fear my rough brew may not be sufficient for $milord's/milady's$  
-			subtle palate. After all, naught I do these days serves well 
+                    "I fear my rough brew may not be sufficient for $milord's/milady's$
+			subtle palate. After all, naught I do these days serves well
 			enough.",
-                    "Aye, the finest %0 only for $milord/milady$. If it please thee, carry 
-			word of my brewing with thee. I could use the customers, these 
+                    "Aye, the finest %0 only for $milord/milady$. If it please thee, carry
+			word of my brewing with thee. I could use the customers, these
 			difficult days."
                 }
             }
             #Attitude Neutral {
                 #Notoriety Infamous, Outlaw {
                     "Aye, %0 is for sale here, even to such a $villain/harridan$ as thee.",
-                    "Indeed, thou canst purchase a draught of %0 here. I am not choosy as 
+                    "Indeed, thou canst purchase a draught of %0 here. I am not choosy as
 			to my custom.",
                     "I sell %0, yes."
                 }
@@ -85,22 +85,22 @@
                 #Notoriety Known, Famous {
                     "'Twould be an honor to sell thee some %0.",
                     "Only the best %0 for $milord/milady$.",
-                    "Oh, my brewing would surely not be good enough for one such as 
+                    "Oh, my brewing would surely not be good enough for one such as
 			thee... but wouldst thou like to try it?"
                 }
             }
             #Attitude Kindly {
                 #Notoriety Infamous {
                     "If I give thee %0 wilt thou leave my establishment alone?",
-                    "If thou gettest drunk off of my %0, thou wilt do something rash... I 
+                    "If thou gettest drunk off of my %0, thou wilt do something rash... I
 			beg thee, restrain thyself.",
-                    "Many an infamous character hath drunk at my bar--a draught of %0 and 
+                    "Many an infamous character hath drunk at my bar--a draught of %0 and
 			thou couldst be added to the list."
                 }
                 #Notoriety Outlaw {
                     "I dislike serving %0 to common ruffians.",
                     "Thou'rt like to smash furniture if I give thee too much %0.",
-                    "Thou lookest somewhat unsavory, but I suppose I could sell thee %0 if 
+                    "Thou lookest somewhat unsavory, but I suppose I could sell thee %0 if
 			thou wert on thy best behavior."
                 }
                 #Notoriety Anonymous {
@@ -116,34 +116,34 @@
             }
             #Attitude Goodhearted {
                 #Notoriety Infamous, Outlaw {
-                    "Canst thou give me one good reason why one such as I should slake the 
+                    "Canst thou give me one good reason why one such as I should slake the
             thirst of a $scoundrel/witch$ such as thee?",
-                    "I have a good life, a good tavern, and the courage to tell thee to 
-			thy face that thou'rt scum, whether thou wishest no more than %0 or 
+                    "I have a good life, a good tavern, and the courage to tell thee to
+			thy face that thou'rt scum, whether thou wishest no more than %0 or
 			no.",
-                    "Aye, I sell %0, and suppose that even a $scoundrel/wench$ such as thee must 
+                    "Aye, I sell %0, and suppose that even a $scoundrel/wench$ such as thee must
 			drink once in a while.",
-                    "Aye, drink some of my %0 to relieve thy troubles and perhaps get thee 
+                    "Aye, drink some of my %0 to relieve thy troubles and perhaps get thee
 			back onto the path of the righteous."
                 }
                 #Notoriety Anonymous {
                     "Gladly will I serve thee %0, friend.",
-                    "I sell most excellent %0 and would be pleased if thou wouldst try a 
+                    "I sell most excellent %0 and would be pleased if thou wouldst try a
 			draught of it.",
-                    "Brewed by mine own hands! 'Tis excellent %0 that I sell--thou 
+                    "Brewed by mine own hands! 'Tis excellent %0 that I sell--thou
 			shouldst try it."
                 }
                 #Notoriety Known {
                     "It would be a pleasure indeed to serve thee of my %0.",
-                    "An honor to have thee here! We sell %0, of course, and I can also 
+                    "An honor to have thee here! We sell %0, of course, and I can also
 			offer thee food.",
-                    "Aye, i can offer thee %0. Might I also tempt thee to stay for a 
+                    "Aye, i can offer thee %0. Might I also tempt thee to stay for a
 			meal?"
                 }
                 #Notoriety Famous {
-                    "Anything I can do to help thee, I would count an honor. If thou 
+                    "Anything I can do to help thee, I would count an honor. If thou
 			desirest %0, I can supply it.",
-                    "Such an honor to have one of thy great renown here, inquiring about 
+                    "Such an honor to have one of thy great renown here, inquiring about
 			%0! Certainly, I sell it.",
                     "The very highest quality %0, brewed by myself, is available
 			here--I shall serve thee from my private cask."
@@ -153,23 +153,23 @@
         #Key "*barmaid*", "*wench*", "*waitress*" {
             #Notoriety Infamous, Outlaw {
                 #Attitude Wicked {
-                    "No shortage of the wenches about, $though I doubt any would spend 
+                    "No shortage of the wenches about, $though I doubt any would spend
             time with thee./so 'tis not likely that I would offer thee a job.$",
-                    "Aye, barmaids, wenches, waitresses. Who can afford to pay them these 
+                    "Aye, barmaids, wenches, waitresses. Who can afford to pay them these
             days? $Plannest thou to steal one away or somesuch?/Seek thee a sister in thy villainy?$",
                     "Don't touch her, she may bite."
                 }
                 #Attitude Belligerent, Neutral, Kindly, Goodhearted {
-                    "If thou harmest or $even lookest sideways at/attempt to recruit away$ my barmaids, I'll call 
+                    "If thou harmest or $even lookest sideways at/attempt to recruit away$ my barmaids, I'll call
 			the guards.",
                     "$Do not get any ideas about the %0./What, seek ye to take the %0's place?$",
-                    "She is her own woman, $though I suspect she would sneer at the likes 
+                    "She is her own woman, $though I suspect she would sneer at the likes
             of thee./not one to succumb to the life thou dost live.$"
                 }
             }
             #Notoriety Anonymous {
                 #Attitude Wicked, Belligerent {
-                    "$Thou'rt a nobody, why dost thou think she would spend the time of day 
+                    "$Thou'rt a nobody, why dost thou think she would spend the time of day
             with thee?/Art thou a friend of hers?$",
                     "Do not pester the help."
                 }
@@ -181,7 +181,7 @@
             }
             #Notoriety Known, Famous {
                 #Attitude Wicked, Belligerent {
-                    "Thou dost seek the %0? I should have known that thy presence here was not 
+                    "Thou dost seek the %0? I should have known that thy presence here was not
 			because of me.",
                     "Fine, speak thou with the %0, since thou art so high and mighty.",
                     "What of her? She is hired help."
@@ -189,17 +189,17 @@
                 #Attitude Neutral, Kindly, Goodhearted {
                     "The %0 would be pleased to meet thee, no doubt.",
                     "What of her? She works hard.",
-                    "The barmaids get quite a lot of unwanted attention, this being an 
+                    "The barmaids get quite a lot of unwanted attention, this being an
 			establishment where men drink."
                 }
             }
         }
         #Key "*food*", "*breakfast*", "*lunch*", "*dinner*" {
             #Attitude Wicked {
-                "Aye, %0 is for sale. With the state of the world these days, I begin to 
-			suspect all is for sale, even the well-being of poor folk like 
+                "Aye, %0 is for sale. With the state of the world these days, I begin to
+			suspect all is for sale, even the well-being of poor folk like
 			me.",
-                "Indeed, I will sell thee %0. If 'twould improve my lot in life, I'd sell 
+                "Indeed, I will sell thee %0. If 'twould improve my lot in life, I'd sell
 			thee the business!",
             }
             #Attitude Belligerent, Neutral {
@@ -209,19 +209,19 @@
             #Attitude Kindly, Goodhearted {
                 "A stout meal can cure many ills. I can supply %0 if thou needest it.",
                 "Certainly we can serve thee %0 if thou dost desire it."
-            }           
+            }
       	}
    }
     #Sophistication Medium {
 #Key "*job*",  "*what*do*",    {
 	"I run this tavern.",
-	"I run this place.", 
-	"I'm the tavernkeeper here.", 
+	"I run this place.",
+	"I'm the tavernkeeper here.",
 			}
 #Key "*tavern*"  {
 	"I keep this tavern clean and in business.",
-	"I am a tavernkeeper, yes.", 
-	"I work hard to keep my customers happy.", 
+	"I am a tavernkeeper, yes.",
+	"I work hard to keep my customers happy.",
 			}
 #Key "*job*", "*what*do*", "*tavernkeeper*"  {
 	"I keep this tavern clean and running.",
@@ -231,7 +231,7 @@
         #Key "*ale*", "*beer*" {
             #Attitude Wicked, Belligerent {
                 #Notoriety Infamous, Outlaw {
-                    "What dost thou care? Aye, I sell %0.", 
+                    "What dost thou care? Aye, I sell %0.",
                     "If thou didst go away, perhaps I might offer some %0 as a parting gift.",
                     "I'll take thy coin for some %0, but don't expect me to wait on thee hand and foot.",
                     "Thou'rt a bigshot criminal, but if thou wreckest the place I'll set the hounds on thee.",
@@ -362,19 +362,19 @@
             #Attitude Kindly, Goodhearted {
                 "A full stomach makes the world go 'round! What %0 didst thou have in mind?",
                 "Dost thou want %0? I can sell it to thee."
-            }           
+            }
       	}
    }
 #Sophistication Low {
 #Key "*job*",  "*what*do*",    {
 	"I run this tavern.",
-	"I run this place.", 
-	"I'm the tavernkeeper here.", 
+	"I run this place.",
+	"I'm the tavernkeeper here.",
 			}
 #Key "*tavern*"  {
 	"I keep this tavern clean and in business.",
-	"I am a tavernkeeper, yes.", 
-	"I work hard to keep my customers happy.", 
+	"I am a tavernkeeper, yes.",
+	"I work hard to keep my customers happy.",
 			}
 #Key "*job*", "*what*do*", "*tavernkeeper*"  {
 	"I keep this tavern clean and running.",
@@ -512,7 +512,7 @@
             #Attitude Kindly, Goodhearted {
                 "Aye, fill yer belly with %0, bring a smile to yer face.",
                 "I can whip up some %0 for ye if ye want it."
-            }           
+            }
       	}
    }
 }

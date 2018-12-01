@@ -228,15 +228,15 @@
             "The Salty Dog is a tavern overlooking the park, right next to The Wayfarer's Inn."
 	}
        #Key "*tavern*", "*Unicorn Horn*" {
-            "If thou seekest a place to drink, well, there are many choices!", 
+            "If thou seekest a place to drink, well, there are many choices!",
             "'Tis an expensive place, but the Unicorn Horn, overlooking the ocean on the east side, serves a decent ale."
         }
        #Key "*tavern*", "*Blue Boar*" {
-            "If thou seekest a place to drink, well, there are many choices!", 
+            "If thou seekest a place to drink, well, there are many choices!",
             "The Blue Boar is just North of the library, on the river."
         }
        #Key "*tavern*", "*Cat's Lair*", {
-            "If thou seekest a place to drink, well, there are many choices!", 
+            "If thou seekest a place to drink, well, there are many choices!",
             "The Cat's Lair is a bit disreputable, as it lies near the docks, but its beer is good."
         }
         #Key "*shipwright*", "*oaken oar*", "*boats*", "*ships*" {
@@ -535,15 +535,15 @@
             "The Salty Dog is a tavern overlooking the park, right next to The Wayfarer's Inn."
 	}
        #Key "*tavern*", "*Unicorn Horn*" {
-            "If thou seekest a place to drink, well, there are many choices!", 
+            "If thou seekest a place to drink, well, there are many choices!",
             "'Tis usually an expensive place, but the Unicorn Horn, overlooking the ocean on the east side, serves a decent ale."
         }
        #Key "*tavern*", "*Blue Boar*" {
-            "If thou seekest a place to drink, well, there are many choices!", 
+            "If thou seekest a place to drink, well, there are many choices!",
             "The Blue Boar is just North of the library, on the river."
         }
        #Key "*tavern*", "*Cat's Lair*", {
-            "If thou seekest a place to drink, well, there are many choices!", 
+            "If thou seekest a place to drink, well, there are many choices!",
             "The Cat's Lair is a bit disreputable, as it lies near the docks, but its beer is good."
         }
         #Key "*shipwright*", "*oaken oar*", "*boats*", "*ships*" {
@@ -681,7 +681,7 @@
         #Key "*orc*", "*camp*" {
             "Orcs live in camps. They's dangerous, too."
         }
-        #Key "*thief*", "*thiev*", "*steal*" {                                                                    
+        #Key "*thief*", "*thiev*", "*steal*" {
             "I dunno about thiefy types.",
             "I once had my pocket picked.",
             "Thou a thief? Don' steal nothin' from me!"
@@ -719,4 +719,4 @@
 }
 
 
-            
+
